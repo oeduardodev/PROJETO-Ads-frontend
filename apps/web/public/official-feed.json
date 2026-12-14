@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-13T21:35:35.872Z",
+  "checkedAt": "2026-12-14T14:04:36.004Z",
   "sourceCount": 99,
   "items": [
     {
@@ -12,7 +12,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www3.ufac.br/prograd/processo-seletivo-para-preenchimento-de-vagas-residuais",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "549:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -25,7 +25,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www3.ufac.br/prograd/processo-seletivo-para-preenchimento-de-vagas-residuais",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "549:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -38,7 +38,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www3.ufac.br/prograd/processo-seletivo-para-preenchimento-de-vagas-residuais",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "549:selection",
       "discoveredAt": "2026-12-12T09:34:35.506Z"
     },
@@ -51,7 +51,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www3.ufac.br/prograd/processo-seletivo-para-preenchimento-de-vagas-residuais",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "549:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -64,7 +64,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://servicos.ufal.br/orgaos/departamento-de-registro-e-controle-academico-drca/ingressar-na-ufal-por-meio-de-transferencia",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "577:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -129,7 +129,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.unifap.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "830:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -142,7 +142,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uesb.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "688:site",
       "discoveredAt": "2026-11-27T21:16:32.742Z"
     },
@@ -155,7 +155,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uesb.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "688:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -168,7 +168,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uneb.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "40:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -181,7 +181,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uneb.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "40:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -194,7 +194,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uneb.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "40:site",
       "discoveredAt": "2026-12-10T03:00:55.445Z"
     },
@@ -207,7 +207,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uece.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "29:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -220,7 +220,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uece.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "29:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -233,7 +233,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uece.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "29:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -246,7 +246,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uece.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "29:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -259,7 +259,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uece.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "29:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -272,7 +272,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uece.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "29:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -285,7 +285,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uece.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "29:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -363,7 +363,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unilab.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "15497:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -376,7 +376,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://unilab.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "15497:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -389,9 +389,35 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unilab.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "15497:site",
       "discoveredAt": "2026-11-20T07:16:04.209Z"
+    },
+    {
+      "institutionId": 746,
+      "institution": "URCA",
+      "state": "CE",
+      "title": "Nuclin abre Seleção para Vagas Remanescentes em Cursos Regulares",
+      "url": "https://www.urca.br/blog/nuclin-abre-selecao-para-vagas-remanescentes-em-cursos-regulares/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.urca.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "746:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 746,
+      "institution": "URCA",
+      "state": "CE",
+      "title": "PARFOR Equidade abre seleção para alunos – vagas remanescentes",
+      "url": "https://www.urca.br/blog/parfor-equidade-abre-selecao-para-alunos-vagas-remanescentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.urca.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "746:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 746,
@@ -402,7 +428,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.urca.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "746:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -415,7 +441,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uva.ce.gov.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "95:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -428,7 +454,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://unb.br/docente-vida-academica/graduacao/formas-de-ingresso/2-publicacoes/570-transferencia-facultativa",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "2:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -441,7 +467,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://faceli.edu.br/",
-      "checkedAt": "2026-12-12T09:34:35.506Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "16010:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -454,7 +480,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://faceli.edu.br/",
-      "checkedAt": "2026-12-12T09:34:35.506Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "16010:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -467,7 +493,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://faceli.edu.br/",
-      "checkedAt": "2026-12-12T09:34:35.506Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "16010:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -480,7 +506,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://faceli.edu.br/",
-      "checkedAt": "2026-12-12T09:34:35.506Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "16010:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -493,7 +519,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ps.ufes.br/psvo2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "573:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -506,7 +532,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://prograd.ufg.br/n/204436-edital-de-preenchimento-de-vagas-remanescentes-para-portador-de-diploma",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "584:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -519,7 +545,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufj.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "25282:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -532,7 +558,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufj.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "25282:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -545,7 +571,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufj.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "25282:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -558,7 +584,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufj.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "25282:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -571,7 +597,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://unicerrado.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "824:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -584,7 +610,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://unicerrado.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "824:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -597,7 +623,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://unicerrado.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "824:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -610,7 +636,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://unifimes.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "4396:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -623,7 +649,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://unifimes.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "4396:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -636,7 +662,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://unifimes.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "4396:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -649,7 +675,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unifimes.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "4396:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -662,7 +688,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unifimes.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "4396:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -675,7 +701,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unifimes.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "4396:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -688,7 +714,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://transferencia.uema.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "568:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -701,7 +727,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uemasul.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "23410:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -714,7 +740,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uemasul.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "23410:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -727,7 +753,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uemasul.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "23410:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -740,7 +766,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uemasul.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "23410:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -753,7 +779,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uemasul.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "23410:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -766,7 +792,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uemasul.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "23410:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -779,7 +805,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uemasul.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "23410:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -792,9 +818,35 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufmg.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "575:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 6,
+      "institution": "UFOP",
+      "state": "MG",
+      "title": "Alto Contraste",
+      "url": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "category": "Reopção",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "6:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 6,
+      "institution": "UFOP",
+      "state": "MG",
+      "title": "Cronograma - Processo Seletivo - Vagas Residuais 2027/1",
+      "url": "https://prograd.ufop.br/sites/default/files/cronograma_proc_seletivo_-_vagas_residuais_2027_1_public_10-07_0.pdf",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "edital",
+      "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "6:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 6,
@@ -805,9 +857,61 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "6:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 6,
+      "institution": "UFOP",
+      "state": "MG",
+      "title": "https://prograd.ufop.br/mapas-dos-campi",
+      "url": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/node/151",
+      "category": "Reopção",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "6:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 6,
+      "institution": "UFOP",
+      "state": "MG",
+      "title": "https://prograd.ufop.br/node/106",
+      "url": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/node/106",
+      "category": "Reopção",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "6:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 6,
+      "institution": "UFOP",
+      "state": "MG",
+      "title": "Inscrições encerradas. Acompanhe o cronograma do processo seletivo.",
+      "url": "https://prograd.ufop.br/sites/default/files/cronograma_proc_seletivo_-_vagas_residuais_2027_1_public_10-07.pdf",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "edital",
+      "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "6:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 6,
+      "institution": "UFOP",
+      "state": "MG",
+      "title": "Mobilidade Acadêmica",
+      "url": "https://prograd.ufop.br/%3Cnolink%3E/mobilidade-academica",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "6:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 6,
@@ -818,7 +922,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "6:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -831,9 +935,22 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "6:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 6,
+      "institution": "UFOP",
+      "state": "MG",
+      "title": "Resolução CONGRAD n. 276/2026 - Fixa calendário para publicação de editais - Vagas Residuais",
+      "url": "https://prograd.ufop.br/sites/default/files/resolucao_congrad_276-2026_fixa_calendario_-_editais_vagas_residuais.pdf",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "edital",
+      "sourceUrl": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "6:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 8,
@@ -844,7 +961,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www2.pse.ufv.br/?page_id=38",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "8:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -857,7 +974,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www2.pse.ufv.br/?page_id=38",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "8:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -870,9 +987,22 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www2.pse.ufv.br/?page_id=38",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "8:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 8,
+      "institution": "UFV",
+      "state": "MG",
+      "title": "Vagas ociosas anteriores:",
+      "url": "https://www2.pse.ufv.br/?resultados_psa_sisu=2025",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www2.pse.ufv.br/?page_id=38",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "8:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 367,
@@ -883,7 +1013,7 @@
       "category": "Reopção",
       "pageKind": "edital",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -896,9 +1026,22 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 367,
+      "institution": "UNIMONTES",
+      "state": "MG",
+      "title": "Monitoria Voluntária do Departamento de Clínica Médica (DCM) – Vagas Remanescentes – 2026",
+      "url": "https://unimontes.br/edital/monitoria-voluntaria-dcm-vagas-remanescentes-2026/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://unimontes.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "367:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 367,
@@ -909,7 +1052,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -922,7 +1065,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -935,7 +1078,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -948,7 +1091,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -961,7 +1104,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -974,7 +1117,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -987,7 +1130,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://unimontes.br/",
-      "checkedAt": "2026-11-17T15:31:38.055Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "367:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1000,7 +1143,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1013,7 +1156,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1026,7 +1169,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1039,7 +1182,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1052,7 +1195,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1065,7 +1208,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-12-01T02:02:46.965Z"
     },
@@ -1078,7 +1221,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1091,7 +1234,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1104,7 +1247,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1117,9 +1260,22 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 694,
+      "institution": "UFMS",
+      "state": "MS",
+      "title": "Orquestra Experimental Comunitária abre inscrições para vagas remanescentes",
+      "url": "https://www.ufms.br/orquestra-experimental-comunitaria-abre-inscricoes-para-vagas-remanescentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.ufms.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "694:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 694,
@@ -1130,7 +1286,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1143,7 +1299,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1156,7 +1312,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufms.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "694:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1169,7 +1325,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1182,7 +1338,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1195,7 +1351,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1208,7 +1364,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1221,9 +1377,35 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 3164,
+      "institution": "IFMT",
+      "state": "MT",
+      "title": "Edital 20/2026 – Auxílio alimentação 2026/02 (Vagas Remanescentes)",
+      "url": "https://ifmt.edu.br/blog/edital/edital-20-2026-auxilio-alimentacao-2026-02-vagas-remanescentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "edital",
+      "sourceUrl": "https://ifmt.edu.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "3164:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 3164,
+      "institution": "IFMT",
+      "state": "MT",
+      "title": "Edital 21/2026 – Auxílio Transporte 2026/02 (Vagas Remanescentes)",
+      "url": "https://ifmt.edu.br/blog/edital/edital-21-2026-auxilio-transporte-2026-02-vagas-remanescentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "edital",
+      "sourceUrl": "https://ifmt.edu.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "3164:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 3164,
@@ -1234,7 +1416,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1247,7 +1429,7 @@
       "category": "Reopção",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1260,7 +1442,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1273,7 +1455,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1286,7 +1468,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1299,7 +1481,7 @@
       "category": "Reopção",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1312,7 +1494,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-18T20:31:28.418Z"
     },
@@ -1325,7 +1507,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://ifmt.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3164:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1338,7 +1520,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ceps.ufpa.br/index.php/moba2027",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "569:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1351,7 +1533,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1364,7 +1546,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1377,7 +1559,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1390,7 +1572,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1403,7 +1585,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:site",
       "discoveredAt": "2026-11-26T21:31:24.851Z"
     },
@@ -1416,7 +1598,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:site",
       "discoveredAt": "2026-11-26T21:31:24.851Z"
     },
@@ -1429,7 +1611,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1442,7 +1624,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:site",
       "discoveredAt": "2026-12-02T02:28:37.941Z"
     },
@@ -1455,7 +1637,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1468,7 +1650,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:site",
       "discoveredAt": "2026-11-26T21:31:24.851Z"
     },
@@ -1481,7 +1663,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:site",
       "discoveredAt": "2026-12-10T22:43:15.568Z"
     },
@@ -1494,7 +1676,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1507,7 +1689,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1520,7 +1702,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "550:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1533,7 +1715,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1546,7 +1728,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-12-12T09:34:35.506Z"
     },
@@ -1559,7 +1741,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1572,7 +1754,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1585,7 +1767,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1598,7 +1780,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.ufpb.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "579:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1611,7 +1793,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.prg.ufpb.br/editais/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "579:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1624,7 +1806,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.prg.ufpb.br/editais/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "579:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1637,7 +1819,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.prg.ufpb.br/editais/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "579:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1650,7 +1832,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.prg.ufpb.br/editais/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "579:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1663,7 +1845,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.prg.ufpb.br/editais/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "579:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1676,7 +1858,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.prg.ufpb.br/editais/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "579:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1689,7 +1871,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ifsertaope.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3161:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1702,7 +1884,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ifsertaope.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3161:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1715,7 +1897,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://ifsertaope.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3161:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1728,7 +1910,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ifsertaope.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3161:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1741,7 +1923,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.ifpe.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "1809:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1923,7 +2105,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uel.br/",
-      "checkedAt": "2026-12-04T07:55:52.633Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "9:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1936,7 +2118,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uel.br/",
-      "checkedAt": "2026-12-04T07:55:52.633Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "9:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1949,7 +2131,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uel.br/",
-      "checkedAt": "2026-12-04T07:55:52.633Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "9:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1962,9 +2144,35 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://sites.uel.br/prograd/graduacao/transferencia-externa/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "9:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 730,
+      "institution": "UEPG",
+      "state": "PR",
+      "title": "Coro infantojuvenil Tons e Cores da UEPG está com vagas remanescentes abertas",
+      "url": "https://www.uepg.br/vagas-remanescentes-tons-e-cores/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.uepg.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "730:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 730,
+      "institution": "UEPG",
+      "state": "PR",
+      "title": "Inscrições para vagas remanescentes em Educação Especial estão abertas",
+      "url": "https://www.uepg.br/par-for-eq-vagas/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.uepg.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "730:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 730,
@@ -1975,7 +2183,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uepg.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "730:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1988,7 +2196,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uepg.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "730:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2001,7 +2209,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uepg.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "730:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2014,7 +2222,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uepg.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "730:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2027,9 +2235,22 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uepg.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "730:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 730,
+      "institution": "UEPG",
+      "state": "PR",
+      "title": "UEPG publica edital de vagas remanescentes para supervisor de residentes médicos nos HUs",
+      "url": "https://www.uepg.br/edital-supervisao-residentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.uepg.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "730:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 571,
@@ -2040,7 +2261,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2053,7 +2274,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-27T08:33:06.017Z"
     },
@@ -2066,7 +2287,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2079,7 +2300,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2092,7 +2313,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2105,7 +2326,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2118,7 +2339,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2131,7 +2352,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2144,7 +2365,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2157,9 +2378,35 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufpr.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "571:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 1126,
+      "institution": "UNICENTRO",
+      "state": "PR",
+      "title": "Central de Notícias “Vagas para portador de diploma medicina”",
+      "url": "https://www3.unicentro.br/noticias/sbss_email_log/central-de-noticias-vagas-para-portador-de-diploma-medicina-2/",
+      "category": "Ingresso de graduados",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www3.unicentro.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "1126:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 1126,
+      "institution": "UNICENTRO",
+      "state": "PR",
+      "title": "Central de Notícias “Vagas para portador de diploma medicina”",
+      "url": "https://www3.unicentro.br/noticias/sbss_email_log/central-de-noticias-vagas-para-portador-de-diploma-medicina/",
+      "category": "Ingresso de graduados",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www3.unicentro.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "1126:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 1126,
@@ -2170,7 +2417,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www3.unicentro.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "1126:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2183,7 +2430,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www3.unicentro.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "1126:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2196,7 +2443,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www3.unicentro.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "1126:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2209,7 +2456,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://www3.unicentro.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "1126:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2222,7 +2469,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://www3.unicentro.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "1126:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2235,7 +2482,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www3.unicentro.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "1126:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2248,7 +2495,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://uniuv.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "649:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2261,9 +2508,22 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uff.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "572:site",
       "discoveredAt": "2026-11-22T19:39:49.539Z"
+    },
+    {
+      "institutionId": 572,
+      "institution": "UFF",
+      "state": "RJ",
+      "title": "Monitores da SBPC: inscrições abertas para vagas remanescentes no alojamento",
+      "url": "https://www.uff.br/informe/monitores-da-sbpc-inscricoes-abertas-para-vagas-remanescentes-no-alojamento/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.uff.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "572:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 572,
@@ -2274,7 +2534,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uff.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "572:site",
       "discoveredAt": "2026-11-22T19:39:49.539Z"
     },
@@ -2287,9 +2547,22 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uff.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "572:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 572,
+      "institution": "UFF",
+      "state": "RJ",
+      "title": "UFF tem vagas remanescentes para o Espaço de Cuidados e Acolhimento Noturno para crianças",
+      "url": "https://www.uff.br/informe/uff-tem-vagas-remanescentes-para-o-espaco-de-cuidados-e-acolhimento-noturno-para-criancas/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www.uff.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "572:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 586,
@@ -2300,7 +2573,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-11-26T08:16:58.251Z"
     },
@@ -2313,7 +2586,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2326,7 +2599,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
     },
@@ -2339,7 +2612,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
     },
@@ -2352,7 +2625,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
     },
@@ -2365,7 +2638,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
     },
@@ -2378,7 +2651,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
     },
@@ -2391,7 +2664,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
     },
@@ -2404,7 +2677,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
     },
@@ -2417,9 +2690,22 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "586:selection",
       "discoveredAt": "2026-12-03T07:19:52.617Z"
+    },
+    {
+      "institutionId": 586,
+      "institution": "UFRJ",
+      "state": "RJ",
+      "title": "Perguntas Frequentes - Vagas Ociosas - 2027/1",
+      "url": "https://acessograduacao.ufrj.br/periodo-2027-1/2027-1-vagas-ociosas-perguntas-frequentes/perguntas-frequentes-vagas-ociosas-2027-1/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "586:selection",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 574,
@@ -2430,9 +2716,35 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://portal.ufrrj.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "574:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 574,
+      "institution": "UFRRJ",
+      "state": "RJ",
+      "title": "Pré-Enem da UFRRJ abre vagas remanescentes em Seropédica",
+      "url": "https://portal.ufrrj.br/pre-enem-da-ufrrj-abre-vagas-remanescentes-em-seropedica/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://portal.ufrrj.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "574:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 574,
+      "institution": "UFRRJ",
+      "state": "RJ",
+      "title": "Pré-Enem da UFRRJ: Câmpus Seropédica abre vagas remanescentes",
+      "url": "https://portal.ufrrj.br/pre-enem-da-ufrrj-campus-seropedica-abre-vagas-remanescentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://portal.ufrrj.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "574:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 574,
@@ -2443,7 +2755,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.ufrrj.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "574:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2456,7 +2768,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.ufrrj.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "574:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2469,7 +2781,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.ufrrj.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "574:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2482,7 +2794,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.ufrrj.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "574:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2495,7 +2807,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uern.br/",
-      "checkedAt": "2026-12-11T15:06:05.243Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "71:site",
       "discoveredAt": "2026-11-17T07:54:42.197Z"
     },
@@ -2508,7 +2820,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uern.br/",
-      "checkedAt": "2026-12-11T15:06:05.243Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "71:site",
       "discoveredAt": "2026-11-17T07:54:42.197Z"
     },
@@ -2521,7 +2833,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uern.br/",
-      "checkedAt": "2026-12-11T15:06:05.243Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "71:site",
       "discoveredAt": "2026-11-17T07:54:42.197Z"
     },
@@ -2690,9 +3002,22 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://uerr.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5077:site",
       "discoveredAt": "2026-12-04T20:51:13.130Z"
+    },
+    {
+      "institutionId": 5077,
+      "institution": "UERR",
+      "state": "RR",
+      "title": "Projeto “Aprenda Xadrez com os Filósofos” tem vagas remanescentes para o nível intermediário/avançado",
+      "url": "https://uerr.edu.br/projeto-aprenda-xadrez-com-os-filosofos-tem-vagas-remanescentes-para-o-nivel-intermediario-avancado/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://uerr.edu.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "5077:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 5077,
@@ -2703,7 +3028,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://uerr.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5077:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2716,7 +3041,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://uerr.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5077:site",
       "discoveredAt": "2026-12-11T15:06:05.243Z"
     },
@@ -2729,9 +3054,22 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uerr.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5077:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 5077,
+      "institution": "UERR",
+      "state": "RR",
+      "title": "UERR abre seleção para vagas remanescentes dos programas de Iniciação Científica",
+      "url": "https://uerr.edu.br/uerr-abre-selecao-para-vagas-remanescentes-dos-programas-de-iniciacao-cientifica/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://uerr.edu.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "5077:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 5077,
@@ -2742,9 +3080,35 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://uerr.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5077:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 5077,
+      "institution": "UERR",
+      "state": "RR",
+      "title": "Uerr lança edital para vagas remanescentes do PIBID",
+      "url": "https://uerr.edu.br/uerr-lanca-edital-para-vagas-remanescentes-do-pibid/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://uerr.edu.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "5077:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 5077,
+      "institution": "UERR",
+      "state": "RR",
+      "title": "UERR oferta 227 vagas para transferência externa em 2027",
+      "url": "https://uerr.edu.br/uerr-oferta-227-vagas-para-transferencia-externa-em-2027/",
+      "category": "Transferência",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://uerr.edu.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "5077:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 789,
@@ -2859,7 +3223,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://fmpsc.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5706:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2872,7 +3236,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://fmpsc.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5706:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2885,7 +3249,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://fmpsc.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "5706:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2898,7 +3262,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://dae.ufsc.br/transferencias-e-retornos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "585:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2911,7 +3275,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://dae.ufsc.br/transferencias-e-retornos/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "585:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2924,7 +3288,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2937,7 +3301,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2950,7 +3314,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2963,7 +3327,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2976,7 +3340,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2989,7 +3353,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3002,7 +3366,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3015,7 +3379,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3028,7 +3392,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3041,7 +3405,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3054,7 +3418,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-18T20:31:28.418Z"
     },
@@ -3067,7 +3431,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3080,7 +3444,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "3:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3106,7 +3470,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://fatecjahu.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "37:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3119,7 +3483,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://fatecjahu.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "37:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3132,7 +3496,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://fatecjahu.edu.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "37:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3301,7 +3665,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://fmj.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "93:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3314,7 +3678,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.unicamp.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "54:site",
       "discoveredAt": "2026-11-17T07:54:42.197Z"
     },
@@ -3361,12 +3725,25 @@
       "institutionId": 55,
       "institution": "USP",
       "state": "SP",
+      "title": "Cursos comunitários da EEFE recebem inscrição para vagas remanescentes",
+      "url": "https://www5.usp.br/noticias/saude-2/cursos-comunitarios-da-eefe-recebem-inscricao-para-vagas-remanescentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www5.usp.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "55:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 55,
+      "institution": "USP",
+      "state": "SP",
       "title": "Fuvest abre inscrições para processo de transferência externa",
       "url": "https://www5.usp.br/noticias/institucional/fuvest-abre-inscricoes-para-processo-de-transferencia-externa-2/",
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www5.usp.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "55:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3379,9 +3756,22 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www5.usp.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "55:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 55,
+      "institution": "USP",
+      "state": "SP",
+      "title": "Fuvest divulga inscritos e locais de prova para transferência externa para USP",
+      "url": "https://www5.usp.br/noticias/vestibular-noticias/fuvest-divulga-inscritos-e-locais-de-prova-para-transferencia-externa-para-usp/",
+      "category": "Transferência",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www5.usp.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "55:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 55,
@@ -3392,9 +3782,48 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www5.usp.br/",
-      "checkedAt": "2026-12-13T21:35:35.872Z",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
       "sourceKey": "55:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 55,
+      "institution": "USP",
+      "state": "SP",
+      "title": "Inscrições para prova de transferência externa para a USP começam na quinta (3)",
+      "url": "https://www5.usp.br/noticias/vestibular-noticias/inscricoes-para-prova-de-transferencia-externa-para-a-usp-comecam-amanha-0304/",
+      "category": "Transferência",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www5.usp.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "55:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 55,
+      "institution": "USP",
+      "state": "SP",
+      "title": "MBA da Poli abre inscrições para vagas remanescentes",
+      "url": "https://www5.usp.br/noticias/educacao/mba-da-poli-abre-inscricoes-para-vagas-remanescentes/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www5.usp.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "55:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
+    },
+    {
+      "institutionId": 55,
+      "institution": "USP",
+      "state": "SP",
+      "title": "Univesp abre inscrições para vagas remanescentes",
+      "url": "https://www5.usp.br/noticias/educacao/univesp-abre-inscricoes-para-vagas-remanescentes-em-cursos-de-engenharia-e-licenciatura/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://www5.usp.br/",
+      "checkedAt": "2026-12-14T14:04:36.004Z",
+      "sourceKey": "55:site",
+      "discoveredAt": "2026-12-14T14:04:36.004Z"
     },
     {
       "institutionId": 29118,
@@ -3443,16 +3872,16 @@
       "acronym": "UNICENTRO",
       "state": "PR",
       "url": "https://www3.unicentro.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 30,
-      "resultCount": 6,
-      "aiStatus": "confirmed"
+      "resultCount": 8,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "1166:selection",
@@ -3460,8 +3889,8 @@
       "acronym": "IFPB",
       "state": "PB",
       "url": "https://estudante.ifpb.edu.br/editais/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -3477,7 +3906,7 @@
       "acronym": "IFPR",
       "state": "PR",
       "url": "https://ifpr.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "NOT_XML",
       "method": "wordpress",
@@ -3496,8 +3925,8 @@
       "acronym": "UFOPA",
       "state": "PA",
       "url": "https://www.ufopa.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3515,8 +3944,8 @@
       "acronym": "UNILAB",
       "state": "CE",
       "url": "https://unilab.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3524,7 +3953,7 @@
       ],
       "candidateCount": 50,
       "resultCount": 3,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "15507:site",
@@ -3532,7 +3961,7 @@
       "acronym": "IFAC",
       "state": "AC",
       "url": "https://portal.ifac.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "error": "fetch failed",
       "attempted": [
         "rss"
@@ -3544,12 +3973,14 @@
       "acronym": "FATEC SCS",
       "state": "SP",
       "url": "https://fatecsaocaetano.cps.sp.gov.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "method": "wordpress",
       "attempted": [
-        "wordpress"
+        "wordpress",
+        "rss",
+        "sitemap"
       ],
       "candidateCount": 4,
       "resultCount": 1,
@@ -3561,18 +3992,16 @@
       "acronym": "FACELI",
       "state": "ES",
       "url": "https://faceli.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
-      "method": "sitemap",
+      "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss",
-        "sitemap"
+        "wordpress"
       ],
-      "candidateCount": 0,
-      "resultCount": 0,
-      "aiStatus": "no_candidates"
+      "candidateCount": 30,
+      "resultCount": 4,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "17:site",
@@ -3580,14 +4009,14 @@
       "acronym": "UFU",
       "state": "MG",
       "url": "https://ufu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
         "sitemap"
       ],
-      "candidateCount": 820,
+      "candidateCount": 821,
       "resultCount": 0,
       "aiStatus": "no_candidates"
     },
@@ -3597,8 +4026,8 @@
       "acronym": "IFPE",
       "state": "PE",
       "url": "https://portal.ifpe.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3606,7 +4035,7 @@
       ],
       "candidateCount": 30,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "1812:site",
@@ -3614,9 +4043,9 @@
       "acronym": "IFAM",
       "state": "AM",
       "url": "https://portal.ifam.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-12T09:34:35.506Z",
-      "error": "HTTP_403",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
+      "error": null,
       "method": "sitemap",
       "attempted": [
         "sitemap"
@@ -3631,7 +4060,7 @@
       "acronym": "UNIVESP",
       "state": "SP",
       "url": "https://univesp.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "HTTP_403",
       "method": "sitemap",
@@ -3650,7 +4079,7 @@
       "acronym": "UFCA",
       "state": "CE",
       "url": "https://www.ufca.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-11T15:06:05.243Z",
       "error": "fetch failed",
       "method": "wordpress",
@@ -3668,8 +4097,8 @@
       "acronym": "UNB",
       "state": "DF",
       "url": "https://unb.br/docente-vida-academica/graduacao/formas-de-ingresso/2-publicacoes/570-transferencia-facultativa",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -3677,7 +4106,7 @@
       ],
       "candidateCount": 71,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "23410:site",
@@ -3685,8 +4114,8 @@
       "acronym": "UEMASUL",
       "state": "MA",
       "url": "https://www.uemasul.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3694,7 +4123,7 @@
       ],
       "candidateCount": 39,
       "resultCount": 7,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "25282:site",
@@ -3702,8 +4131,8 @@
       "acronym": "UFJ",
       "state": "GO",
       "url": "https://ufj.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3711,7 +4140,7 @@
       ],
       "candidateCount": 20,
       "resultCount": 4,
-      "aiStatus": "GEMINI_HTTP_503"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "2564:selection",
@@ -3719,8 +4148,8 @@
       "acronym": "UFCG",
       "state": "PB",
       "url": "https://comprov.ufcg.edu.br/graduacao.html",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -3728,7 +4157,7 @@
       ],
       "candidateCount": 48,
       "resultCount": 5,
-      "aiStatus": "GEMINI_HTTP_503"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "27103:site",
@@ -3736,7 +4165,7 @@
       "acronym": "UnDF",
       "state": "DF",
       "url": "https://universidade.df.gov.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "sitemap",
@@ -3753,8 +4182,8 @@
       "acronym": "UECE",
       "state": "CE",
       "url": "https://www.uece.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3770,7 +4199,7 @@
       "acronym": "UFNT",
       "state": "TO",
       "url": "https://ufnt.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "wordpress",
@@ -3789,8 +4218,8 @@
       "acronym": "UFS",
       "state": "SE",
       "url": "https://prograd.ufs.br/pagina/33013-editais-prograd-2026",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -3798,7 +4227,7 @@
       ],
       "candidateCount": 237,
       "resultCount": 13,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "3161:site",
@@ -3806,8 +4235,8 @@
       "acronym": "IF SERTÃO-PE",
       "state": "PE",
       "url": "https://ifsertaope.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3815,7 +4244,7 @@
       ],
       "candidateCount": 32,
       "resultCount": 4,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "3162:site",
@@ -3823,8 +4252,8 @@
       "acronym": "IFSC",
       "state": "SC",
       "url": "https://www.ifsc.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -3840,16 +4269,16 @@
       "acronym": "IFMT",
       "state": "MT",
       "url": "https://ifmt.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 33,
-      "resultCount": 13,
-      "aiStatus": "confirmed"
+      "resultCount": 15,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "3172:site",
@@ -3857,7 +4286,7 @@
       "acronym": "UEA",
       "state": "AM",
       "url": "https://uea.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-27T08:33:06.017Z",
       "error": "HTTP_404",
       "method": "wordpress",
@@ -3875,8 +4304,8 @@
       "acronym": "IFRR",
       "state": "RR",
       "url": "https://www.ifrr.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -3892,17 +4321,16 @@
       "acronym": "UNIMONTES",
       "state": "MG",
       "url": "https://unimontes.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-11-17T15:31:38.055Z",
-      "error": "fetch failed",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
+      "error": null,
       "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss"
+        "wordpress"
       ],
       "candidateCount": 50,
-      "resultCount": 9,
-      "aiStatus": "confirmed"
+      "resultCount": 10,
+      "aiStatus": "GEMINI_HTTP_503"
     },
     {
       "key": "37:site",
@@ -3910,8 +4338,8 @@
       "acronym": "FATEC-JAHU",
       "state": "SP",
       "url": "https://fatecjahu.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3927,8 +4355,8 @@
       "acronym": "UNEB",
       "state": "BA",
       "url": "https://portal.uneb.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -3944,12 +4372,14 @@
       "acronym": "FATECGA",
       "state": "SP",
       "url": "https://fatecgarca.cps.sp.gov.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "method": "wordpress",
       "attempted": [
-        "wordpress"
+        "wordpress",
+        "rss",
+        "sitemap"
       ],
       "candidateCount": 21,
       "resultCount": 4,
@@ -3961,7 +4391,7 @@
       "acronym": "UPE",
       "state": "PE",
       "url": "https://upe.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "wordpress",
@@ -3979,8 +4409,8 @@
       "acronym": "FAMEMA",
       "state": "SP",
       "url": "https://www.famema.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -3998,8 +4428,8 @@
       "acronym": "UNIFIMES",
       "state": "GO",
       "url": "https://unifimes.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4007,7 +4437,7 @@
       ],
       "candidateCount": 33,
       "resultCount": 6,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "441:site",
@@ -4015,7 +4445,7 @@
       "acronym": "UNC",
       "state": "SC",
       "url": "https://www.unc.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "error": "OFF_DOMAIN_REDIRECT",
       "attempted": [
         "sitemap"
@@ -4027,7 +4457,7 @@
       "acronym": "IFRO",
       "state": "RO",
       "url": "https://selecao.ifro.edu.br/especial",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T04:26:11.522Z",
       "error": "fetch failed",
       "method": "html",
@@ -4044,8 +4474,8 @@
       "acronym": "UFABC",
       "state": "SP",
       "url": "https://www.ufabc.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4061,12 +4491,14 @@
       "acronym": "FATECPG",
       "state": "SP",
       "url": "https://fatecpg.cps.sp.gov.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": null,
+      "error": "The operation was aborted due to timeout",
       "method": "wordpress",
       "attempted": [
-        "wordpress"
+        "wordpress",
+        "rss",
+        "sitemap"
       ],
       "candidateCount": 20,
       "resultCount": 5,
@@ -4078,16 +4510,16 @@
       "acronym": "UERR",
       "state": "RR",
       "url": "https://uerr.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 43,
-      "resultCount": 5,
-      "aiStatus": "confirmed"
+      "resultCount": 9,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "54:site",
@@ -4095,8 +4527,8 @@
       "acronym": "UNICAMP",
       "state": "SP",
       "url": "https://www.unicamp.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4112,8 +4544,8 @@
       "acronym": "UFAC",
       "state": "AC",
       "url": "https://www3.ufac.br/prograd/processo-seletivo-para-preenchimento-de-vagas-residuais",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4121,7 +4553,7 @@
       ],
       "candidateCount": 2029,
       "resultCount": 4,
-      "aiStatus": "GEMINI_HTTP_503"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "55:site",
@@ -4129,16 +4561,16 @@
       "acronym": "USP",
       "state": "SP",
       "url": "https://www5.usp.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 29,
-      "resultCount": 3,
-      "aiStatus": "confirmed"
+      "resultCount": 8,
+      "aiStatus": "GEMINI_HTTP_503"
     },
     {
       "key": "550:selection",
@@ -4146,8 +4578,8 @@
       "acronym": "UEPB",
       "state": "PB",
       "url": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4155,7 +4587,7 @@
       ],
       "candidateCount": 349,
       "resultCount": 12,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "550:site",
@@ -4163,8 +4595,8 @@
       "acronym": "UEPB",
       "state": "PB",
       "url": "https://uepb.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4180,8 +4612,8 @@
       "acronym": "UEMA",
       "state": "MA",
       "url": "https://transferencia.uema.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4189,7 +4621,7 @@
       ],
       "candidateCount": 5,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "568:site",
@@ -4197,8 +4629,8 @@
       "acronym": "UEMA",
       "state": "MA",
       "url": "https://www.uema.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4214,8 +4646,8 @@
       "acronym": "UFPA",
       "state": "PA",
       "url": "https://www.ceps.ufpa.br/index.php/moba2027",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4223,7 +4655,7 @@
       ],
       "candidateCount": 120,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "570:selection",
@@ -4231,7 +4663,7 @@
       "acronym": "UFRN",
       "state": "RN",
       "url": "https://comperve.ufrn.br/conteudo/extravestibular.php",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "html",
@@ -4248,8 +4680,8 @@
       "acronym": "FMP",
       "state": "SC",
       "url": "https://fmpsc.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4257,7 +4689,7 @@
       ],
       "candidateCount": 17,
       "resultCount": 3,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "571:site",
@@ -4265,8 +4697,8 @@
       "acronym": "UFPR",
       "state": "PR",
       "url": "https://ufpr.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4282,16 +4714,16 @@
       "acronym": "UFF",
       "state": "RJ",
       "url": "https://www.uff.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 40,
-      "resultCount": 3,
-      "aiStatus": "confirmed"
+      "resultCount": 5,
+      "aiStatus": "GEMINI_INVALID_RESPONSE"
     },
     {
       "key": "573:selection",
@@ -4299,8 +4731,8 @@
       "acronym": "UFES",
       "state": "ES",
       "url": "https://ps.ufes.br/psvo2026",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4308,7 +4740,7 @@
       ],
       "candidateCount": 88,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "573:site",
@@ -4316,8 +4748,8 @@
       "acronym": "UFES",
       "state": "ES",
       "url": "https://www.ufes.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4333,16 +4765,16 @@
       "acronym": "UFRRJ",
       "state": "RJ",
       "url": "https://portal.ufrrj.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 46,
-      "resultCount": 5,
-      "aiStatus": "confirmed"
+      "resultCount": 7,
+      "aiStatus": "GEMINI_HTTP_429"
     },
     {
       "key": "575:site",
@@ -4350,8 +4782,8 @@
       "acronym": "UFMG",
       "state": "MG",
       "url": "https://www.ufmg.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4359,7 +4791,7 @@
       ],
       "candidateCount": 28,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "576:site",
@@ -4367,8 +4799,8 @@
       "acronym": "UFJF",
       "state": "MG",
       "url": "https://www2.ufjf.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4385,8 +4817,8 @@
       "acronym": "UFAL",
       "state": "AL",
       "url": "https://servicos.ufal.br/orgaos/departamento-de-registro-e-controle-academico-drca/ingressar-na-ufal-por-meio-de-transferencia",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4394,7 +4826,7 @@
       ],
       "candidateCount": 23,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "579:selection",
@@ -4402,8 +4834,8 @@
       "acronym": "UFPB",
       "state": "PB",
       "url": "https://www.prg.ufpb.br/editais/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4411,7 +4843,7 @@
       ],
       "candidateCount": 99,
       "resultCount": 6,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "579:site",
@@ -4419,8 +4851,8 @@
       "acronym": "UFPB",
       "state": "PB",
       "url": "https://www.ufpb.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4428,7 +4860,7 @@
       ],
       "candidateCount": 40,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "58:site",
@@ -4436,12 +4868,14 @@
       "acronym": "FDSBC",
       "state": "SP",
       "url": "https://www.direitosbc.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": null,
+      "error": "NOT_XML",
       "method": "wordpress",
       "attempted": [
-        "wordpress"
+        "wordpress",
+        "rss",
+        "sitemap"
       ],
       "candidateCount": 20,
       "resultCount": 3,
@@ -4453,9 +4887,9 @@
       "acronym": "UFSM",
       "state": "RS",
       "url": "https://www.ufsm.br/pro-reitorias/prograd/ingresse-na-ufsm/edital-de-ingresso-reingresso",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": null,
+      "error": "fetch failed",
       "method": "html",
       "attempted": [
         "html"
@@ -4470,8 +4904,8 @@
       "acronym": "UFSM",
       "state": "RS",
       "url": "https://www.ufsm.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4489,8 +4923,8 @@
       "acronym": "UFC",
       "state": "CE",
       "url": "https://www.ufc.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "rss",
       "attempted": [
@@ -4506,8 +4940,8 @@
       "acronym": "UFG",
       "state": "GO",
       "url": "https://prograd.ufg.br/n/204436-edital-de-preenchimento-de-vagas-remanescentes-para-portador-de-diploma",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4515,7 +4949,7 @@
       ],
       "candidateCount": 57,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "584:site",
@@ -4523,8 +4957,8 @@
       "acronym": "UFG",
       "state": "GO",
       "url": "https://ufg.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "rss",
       "attempted": [
@@ -4540,8 +4974,8 @@
       "acronym": "UFSC",
       "state": "SC",
       "url": "https://dae.ufsc.br/transferencias-e-retornos/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -4549,7 +4983,7 @@
       ],
       "candidateCount": 63,
       "resultCount": 2,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "585:site",
@@ -4557,8 +4991,8 @@
       "acronym": "UFSC",
       "state": "SC",
       "url": "https://en.ufsc.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "rss",
       "attempted": [
@@ -4574,16 +5008,16 @@
       "acronym": "UFRJ",
       "state": "RJ",
       "url": "https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
         "html"
       ],
       "candidateCount": 27,
-      "resultCount": 10,
-      "aiStatus": "confirmed"
+      "resultCount": 11,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "586:site",
@@ -4591,8 +5025,8 @@
       "acronym": "UFRJ",
       "state": "RJ",
       "url": "https://ufrj.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4610,8 +5044,8 @@
       "acronym": "UFERSA",
       "state": "RN",
       "url": "https://ufersa.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4629,7 +5063,7 @@
       "acronym": "UFRA",
       "state": "PA",
       "url": "https://novo.ufra.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "sitemap",
@@ -4646,7 +5080,7 @@
       "acronym": "UNIFESP",
       "state": "SP",
       "url": "https://portal.unifesp.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-28T07:48:37.340Z",
       "error": "HTTP_403",
       "method": "sitemap",
@@ -4663,7 +5097,7 @@
       "acronym": "CEFET/MG",
       "state": "MG",
       "url": "https://www.cefetmg.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "rss",
@@ -4681,8 +5115,8 @@
       "acronym": "UNIFAL-MG",
       "state": "MG",
       "url": "https://www.unifal-mg.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4699,16 +5133,16 @@
       "acronym": "UFOP",
       "state": "MG",
       "url": "https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
         "html"
       ],
       "candidateCount": 148,
-      "resultCount": 3,
-      "aiStatus": "confirmed"
+      "resultCount": 10,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "6:site",
@@ -4716,8 +5150,8 @@
       "acronym": "UFOP",
       "state": "MG",
       "url": "https://www.ufop.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4733,8 +5167,8 @@
       "acronym": "UNI-FACEF",
       "state": "SP",
       "url": "https://www.unifacef.com.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "error": "HTTP_403",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "error": "TOO_LARGE",
       "attempted": [
         "sitemap"
       ]
@@ -4745,7 +5179,7 @@
       "acronym": "IFMA",
       "state": "MA",
       "url": "https://portal.ifma.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "HTTP_403",
       "method": "wordpress",
@@ -4764,8 +5198,8 @@
       "acronym": "USCS",
       "state": "SP",
       "url": "https://www.uscs.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4782,8 +5216,8 @@
       "acronym": "UFPEL",
       "state": "RS",
       "url": "https://portal.ufpel.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4801,8 +5235,8 @@
       "acronym": "UNIUV",
       "state": "PR",
       "url": "https://uniuv.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4810,7 +5244,7 @@
       ],
       "candidateCount": 10,
       "resultCount": 1,
-      "aiStatus": "GEMINI_HTTP_503"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "666:site",
@@ -4818,7 +5252,7 @@
       "acronym": "UEFS",
       "state": "BA",
       "url": "https://www.uefs.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "sitemap",
@@ -4835,8 +5269,8 @@
       "acronym": "UESB",
       "state": "BA",
       "url": "https://www.uesb.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -4844,7 +5278,7 @@
       ],
       "candidateCount": 36,
       "resultCount": 2,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "694:site",
@@ -4852,16 +5286,16 @@
       "acronym": "UFMS",
       "state": "MS",
       "url": "https://www.ufms.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 40,
-      "resultCount": 13,
-      "aiStatus": "confirmed"
+      "resultCount": 14,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "699:site",
@@ -4869,7 +5303,7 @@
       "acronym": "UNIR",
       "state": "RO",
       "url": "https://www.unir.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-11-17T15:31:38.055Z",
       "error": "fetch failed",
       "method": "rss",
@@ -4886,16 +5320,16 @@
       "acronym": "UERN",
       "state": "RN",
       "url": "https://portal.uern.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 40,
-      "resultCount": 0,
-      "aiStatus": "confirmed"
+      "resultCount": 3,
+      "aiStatus": "GEMINI_HTTP_503"
     },
     {
       "key": "730:site",
@@ -4903,16 +5337,16 @@
       "acronym": "UEPG",
       "state": "PR",
       "url": "https://www.uepg.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 40,
-      "resultCount": 5,
-      "aiStatus": "confirmed"
+      "resultCount": 8,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "746:site",
@@ -4920,16 +5354,16 @@
       "acronym": "URCA",
       "state": "CE",
       "url": "https://www.urca.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
         "wordpress"
       ],
       "candidateCount": 40,
-      "resultCount": 1,
-      "aiStatus": "confirmed"
+      "resultCount": 3,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "756:site",
@@ -4937,12 +5371,14 @@
       "acronym": "UESPI",
       "state": "PI",
       "url": "https://uespi.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": null,
+      "error": "fetch failed",
       "method": "wordpress",
       "attempted": [
-        "wordpress"
+        "wordpress",
+        "rss",
+        "sitemap"
       ],
       "candidateCount": 34,
       "resultCount": 8,
@@ -4954,8 +5390,8 @@
       "acronym": "FURB",
       "state": "SC",
       "url": "https://www.furb.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -4971,12 +5407,14 @@
       "acronym": "UFRR",
       "state": "RR",
       "url": "https://ufrr.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": null,
+      "error": "fetch failed",
       "method": "wordpress",
       "attempted": [
-        "wordpress"
+        "wordpress",
+        "rss",
+        "sitemap"
       ],
       "candidateCount": 40,
       "resultCount": 5,
@@ -4988,16 +5426,16 @@
       "acronym": "UFV",
       "state": "MG",
       "url": "https://www2.pse.ufv.br/?page_id=38",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
         "html"
       ],
       "candidateCount": 132,
-      "resultCount": 3,
-      "aiStatus": "confirmed"
+      "resultCount": 4,
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "8:site",
@@ -5005,8 +5443,8 @@
       "acronym": "UFV",
       "state": "MG",
       "url": "https://www.ufv.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "rss",
       "attempted": [
@@ -5023,8 +5461,8 @@
       "acronym": "UNICERRADO",
       "state": "GO",
       "url": "https://unicerrado.edu.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -5032,7 +5470,7 @@
       ],
       "candidateCount": 32,
       "resultCount": 3,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "830:site",
@@ -5040,8 +5478,8 @@
       "acronym": "UNIFAP",
       "state": "AP",
       "url": "https://www.unifap.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -5049,7 +5487,7 @@
       ],
       "candidateCount": 36,
       "resultCount": 1,
-      "aiStatus": "confirmed"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "9:selection",
@@ -5057,8 +5495,8 @@
       "acronym": "UEL",
       "state": "PR",
       "url": "https://sites.uel.br/prograd/graduacao/transferencia-externa/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "html",
       "attempted": [
@@ -5066,7 +5504,7 @@
       ],
       "candidateCount": 82,
       "resultCount": 1,
-      "aiStatus": "GEMINI_HTTP_503"
+      "aiStatus": "quota_fallback"
     },
     {
       "key": "9:site",
@@ -5074,8 +5512,8 @@
       "acronym": "UEL",
       "state": "PR",
       "url": "https://portal.uel.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -5084,8 +5522,8 @@
         "sitemap"
       ],
       "candidateCount": 1905,
-      "resultCount": 0,
-      "aiStatus": "confirmed"
+      "resultCount": 3,
+      "aiStatus": "GEMINI_HTTP_503"
     },
     {
       "key": "93:site",
@@ -5093,8 +5531,8 @@
       "acronym": "FMJ",
       "state": "SP",
       "url": "https://fmj.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
@@ -5110,8 +5548,8 @@
       "acronym": "ESEFJ",
       "state": "SP",
       "url": "https://esef.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "sitemap",
       "attempted": [
@@ -5129,8 +5567,8 @@
       "acronym": "UVA",
       "state": "CE",
       "url": "https://www.uva.ce.gov.br/",
-      "lastAttempt": "2026-12-13T21:35:35.872Z",
-      "lastSuccess": "2026-12-13T21:35:35.872Z",
+      "lastAttempt": "2026-12-14T14:04:36.004Z",
+      "lastSuccess": "2026-12-14T14:04:36.004Z",
       "error": null,
       "method": "wordpress",
       "attempted": [
