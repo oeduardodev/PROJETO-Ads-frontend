@@ -42,3 +42,21 @@ jobs:
           git add apps/web/public/official-feed.json
           git commit -m 'chore(feed): refresh official selection snapshot'
           git push origin HEAD:main
+
+  sync:
+    needs: update
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:
+      - name: Sync validated national feed to production
+        run: |
+          token=$(curl --fail --silent --show-error \
+            -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=alem-do-sisu-feed" | jq -er .value)
+          echo "::add-mask::$token"
+          curl --fail --silent --show-error --retry 3 --retry-all-errors \
+            -H "Authorization: Bearer $token" \
+            https://alem-do-sisu-api.vercel.app/api/v1/official-feed/sync
