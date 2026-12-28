@@ -62,6 +62,7 @@ describe('admin source dashboard', () => {
     const api = {
       list: vi.fn().mockResolvedValue([source]),
       get: vi.fn().mockResolvedValue(detail),
+      authorize: vi.fn().mockResolvedValue({ authorized: 1 }),
       run: vi.fn().mockResolvedValue({ sourceId, jobId: 'manual-job-1', state: 'queued' }),
     };
     const router = { navigate: vi.fn().mockResolvedValue(true) };
@@ -80,6 +81,62 @@ describe('admin source dashboard', () => {
     fixture.detectChanges();
     return { fixture, api, router };
   }
+
+  it('selects eligible sources across pages and authorizes only after explicit review', async () => {
+    const { fixture, api } = await setup();
+    const component = fixture.componentInstance;
+    const eligible = { ...source, id: 'draft', status: 'DRAFT', canAuthorize: true };
+    const other = { ...eligible, id: 'other' };
+    const page = fixture.nativeElement as HTMLElement;
+    api.list
+      .mockResolvedValueOnce([
+        eligible,
+        ...Array.from({ length: 99 }, (_, i) => ({ ...source, id: String(i) })),
+      ])
+      .mockResolvedValueOnce([other]);
+    await component.load();
+    fixture.detectChanges();
+    expect(api.list).toHaveBeenCalledWith(2);
+    expect(component.sources().length).toBe(101);
+    const all = page.querySelector<HTMLInputElement>('.source-batch__bar input')!;
+    all.click();
+    fixture.detectChanges();
+    expect(component.selection()).toEqual([eligible, other]);
+    expect(all.checked).toBe(true);
+    all.click();
+    fixture.detectChanges();
+    expect(component.selection()).toEqual([]);
+    all.click();
+    fixture.detectChanges();
+    page.querySelector<HTMLInputElement>('.source-row input')!.click();
+    fixture.detectChanges();
+    expect(all.indeterminate).toBe(true);
+    page.querySelector<HTMLButtonElement>('.source-batch__bar button')!.click();
+    fixture.detectChanges();
+    component.reason.set(' Revisei os editais públicos. ');
+    await component.authorize();
+    expect(api.authorize).not.toHaveBeenCalled();
+    component.verified.set(true);
+    await Promise.all([component.authorize(), component.authorize()]);
+    expect(api.authorize).toHaveBeenCalledExactlyOnceWith([other], 'Revisei os editais públicos.');
+    expect(component.message()).toContain('1 fonte autorizada');
+    expect(component.selection()).toEqual([]);
+  });
+
+  it('cancels a batch without sending or keeping a confirmation', async () => {
+    const { fixture, api } = await setup();
+    const component = fixture.componentInstance;
+    component.sources.set([{ ...source, canAuthorize: true, status: 'DRAFT' }]);
+    component.markAll(true);
+    component.confirming.set(true);
+    component.reason.set('Revisado');
+    component.verified.set(true);
+    component.cancelAuthorization();
+    await component.authorize();
+    expect(component.reason()).toBe('');
+    expect(component.verified()).toBe(false);
+    expect(api.authorize).not.toHaveBeenCalled();
+  });
 
   it('shows persisted source failures, candidate count, retry queue, and global queue state', async () => {
     const { fixture } = await setup();

@@ -178,15 +178,78 @@
   font-size: 1.4rem;
 }
 
+.source-batch {
+  margin-bottom: 1.25rem;
+}
+
+.source-batch__bar {
+  display: flex;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.9rem 1rem;
+  background: var(--color-lilac);
+  border: 3px solid var(--color-ink);
+}
+
+.source-batch__bar label {
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.source-batch__bar span {
+  flex: 1 1 12rem;
+  font-size: 0.9rem;
+}
+
+.source-batch__review {
+  max-height: 14rem;
+  overflow: auto;
+  padding: 0 0.5rem;
+  list-style: none;
+  font-size: 0.9rem;
+}
+.source-batch__review li {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--color-ink);
+}
+.source-batch__review a {
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+  margin-inline-start: 0.5rem;
+}
+.source-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.source-dashboard input[type='checkbox'] {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  vertical-align: middle;
+  accent-color: var(--color-blue);
+  cursor: pointer;
+}
+
 .source-list__items {
   display: grid;
+  max-height: 65vh;
+  overflow: auto;
   gap: 0.75rem;
   margin: 1rem 0 0;
-  padding: 0;
+  padding: 0.35rem;
   list-style: none;
 }
 
+.source-card__top {
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+
 .source-card {
+  min-width: 0;
   display: grid;
   width: 100%;
   gap: 0.4rem;
@@ -385,6 +448,7 @@
 }
 
 .source-confirm__actions {
+  flex-wrap: wrap;
   justify-content: end;
   margin-top: 0.75rem;
 }

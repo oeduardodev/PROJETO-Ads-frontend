@@ -33,6 +33,99 @@
     </article>
   </section>
 
+  @if (eligible().length) {
+    <section class="source-batch" aria-label="Autorização de fontes">
+      <div class="source-batch__bar">
+        <label>
+          <input
+            type="checkbox"
+            [checked]="allMarked()"
+            [indeterminate]="selection().length > 0 && !allMarked()"
+            [disabled]="confirming() || authorizing()"
+            (change)="markAll($any($event.target).checked)"
+          />
+          Marcar todas
+        </label>
+        <span role="status"
+          >{{ selection().length }} de {{ eligible().length }} fontes disponíveis selecionadas</span
+        >
+        @if (!confirming()) {
+          <button
+            type="button"
+            class="source-run-button"
+            [disabled]="!selection().length"
+            (click)="confirming.set(true); message.set('')"
+          >
+            Autorizar selecionadas ({{ selection().length }})
+          </button>
+        }
+      </div>
+      @if (confirming()) {
+        <form class="source-confirm" (submit)="$event.preventDefault(); authorize()">
+          <h4>
+            Autorizar coleta de {{ selection().length }}
+            {{ selection().length === 1 ? 'fonte' : 'fontes' }}?
+          </h4>
+          <p>
+            A coleta periódica poderá ler editais públicos e enviar trechos ao Gemini. Cada edital
+            continuará em revisão até a aprovação individual.
+          </p>
+          <ul class="source-batch__review" aria-label="Fontes selecionadas">
+            @for (item of selection(); track item.id) {
+              <li>
+                <strong>{{ item.institution?.acronym }}</strong>
+                <a [href]="safeHttpsUrl(item.url)" target="_blank" rel="noopener noreferrer"
+                  >{{ item.url }} ↗</a
+                >
+              </li>
+            }
+          </ul>
+          <label for="batch-reason">Justificativa para o lote</label>
+          <textarea
+            id="batch-reason"
+            rows="2"
+            maxlength="4000"
+            required
+            [disabled]="authorizing()"
+            [value]="reason()"
+            (input)="reason.set($any($event.target).value)"
+          ></textarea>
+          <label>
+            <input
+              type="checkbox"
+              required
+              [disabled]="authorizing()"
+              [checked]="verified()"
+              (change)="verified.set($any($event.target).checked)"
+            />
+            Verifiquei as fontes oficiais e as regras de acesso e autorizo a coleta e a análise dos
+            trechos por IA.
+          </label>
+          @if (batchError()) {
+            <p class="source-inline-error" role="alert">{{ batchError() }}</p>
+          }
+          <div class="source-confirm__actions">
+            <button
+              type="button"
+              class="source-cancel-button"
+              [disabled]="authorizing()"
+              (click)="cancelAuthorization()"
+            >
+              Cancelar
+            </button>
+            <button
+              class="source-run-button"
+              type="submit"
+              [disabled]="authorizing() || !verified() || !reason().trim()"
+            >
+              {{ authorizing() ? 'Autorizando…' : 'Confirmar autorização' }}
+            </button>
+          </div>
+        </form>
+      }
+    </section>
+  }
+
   <div class="source-layout">
     <aside class="source-list" aria-labelledby="source-list-title">
       <div class="source-list__heading">
@@ -44,6 +137,7 @@
           class="source-icon-button"
           type="button"
           aria-label="Atualizar fontes"
+          [disabled]="loading() || authorizing()"
           (click)="load()"
         >
           ↻
@@ -56,7 +150,16 @@
       } @else {
         <ul class="source-list__items">
           @for (source of sources(); track source.id) {
-            <li>
+            <li class="source-row">
+              @if (source.canAuthorize) {
+                <input
+                  type="checkbox"
+                  [attr.aria-label]="'Marcar fonte ' + source.url"
+                  [checked]="marked().has(source.id)"
+                  [disabled]="confirming() || authorizing()"
+                  (change)="mark(source, $any($event.target).checked)"
+                />
+              }
               <button
                 type="button"
                 class="source-card"
@@ -65,7 +168,7 @@
                 (click)="select(source.id)"
               >
                 <span class="source-card__top">
-                  <strong>{{ source.allowedDomain.host }}</strong>
+                  <strong>{{ source.institution?.acronym }} {{ source.allowedDomain.host }}</strong>
                   <span class="source-status" [attr.data-health]="source.health">{{
                     source.health
                   }}</span>

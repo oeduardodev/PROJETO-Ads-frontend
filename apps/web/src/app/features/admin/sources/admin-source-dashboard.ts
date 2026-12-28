@@ -14,6 +14,17 @@ export class AdminSourceDashboard implements OnInit {
   readonly sources = signal<AdminSource[]>([]);
   readonly loading = signal(true);
   readonly error = signal('');
+  readonly marked = signal(new Set<string>());
+  readonly eligible = computed(() => this.sources().filter((row) => row.canAuthorize));
+  readonly selection = computed(() => this.eligible().filter((row) => this.marked().has(row.id)));
+  readonly allMarked = computed(
+    () => this.eligible().length > 0 && this.selection().length === this.eligible().length,
+  );
+  readonly confirming = signal(false);
+  readonly verified = signal(false);
+  readonly reason = signal('');
+  readonly authorizing = signal(false);
+  readonly batchError = signal('');
   readonly detail = signal<AdminSourceDetail | null>(null);
   readonly detailLoading = signal(false);
   readonly selectedId = signal<string | null>(null);
@@ -40,10 +51,20 @@ export class AdminSourceDashboard implements OnInit {
   async load(): Promise<void> {
     this.loading.set(true);
     this.error.set('');
+    this.marked.set(new Set());
+    this.cancelAuthorization();
+    this.sources.set([]);
+    this.detail.set(null);
     try {
-      const rows = await this.api.list();
+      const pages = new Map<string, AdminSource>();
+      for (let page = 1; ; page++) {
+        const items = await this.api.list(page);
+        for (const item of items) pages.set(item.id, item);
+        if (items.length < 100) break;
+      }
+      const rows = [...pages.values()];
       this.sources.set(rows);
-      const id = this.selectedId() ?? rows[0]?.id ?? null;
+      const id = rows.find((row) => row.id === this.selectedId())?.id ?? rows[0]?.id ?? null;
       this.selectedId.set(id);
       if (id) await this.select(id);
       else this.detail.set(null);
@@ -55,6 +76,59 @@ export class AdminSourceDashboard implements OnInit {
     }
   }
 
+  markAll(check: boolean): void {
+    if (this.confirming() || this.authorizing()) return;
+    this.marked.set(new Set(check ? this.eligible().map((row) => row.id) : []));
+  }
+
+  mark(row: AdminSource, check: boolean): void {
+    if (!row.canAuthorize || this.confirming() || this.authorizing()) return;
+    const selected = new Set(this.marked());
+    if (check) selected.add(row.id);
+    else selected.delete(row.id);
+    this.marked.set(selected);
+  }
+
+  cancelAuthorization(): void {
+    this.confirming.set(false);
+    this.verified.set(false);
+    this.reason.set('');
+    this.batchError.set('');
+  }
+
+  async authorize(): Promise<void> {
+    const rows = this.selection();
+    const reason = this.reason().trim();
+    if (!this.confirming() || this.authorizing() || !this.verified() || !rows.length || !reason)
+      return;
+    this.authorizing.set(true);
+    this.batchError.set('');
+    this.message.set('');
+    try {
+      const { authorized } = await this.api.authorize(rows, reason);
+      this.message.set(
+        authorized === 1
+          ? '1 fonte autorizada para coleta.'
+          : `${authorized} fontes autorizadas para coleta.`,
+      );
+      await this.load();
+    } catch (error) {
+      if (error instanceof HttpErrorResponse && error.status === 409) {
+        this.batchError.set(
+          'A lista mudou. Nenhuma fonte foi autorizada neste lote. Atualize as fontes e refaça a seleção.',
+        );
+      } else {
+        await this.handleError(
+          error,
+          'Não foi possível confirmar a autorização. Atualize a lista para conferir a situação das fontes.',
+        );
+        this.batchError.set(this.runError());
+      }
+    } finally {
+      this.authorizing.set(false);
+    }
+  }
+
   async select(id: string): Promise<void> {
     this.selectedId.set(id);
     this.detailLoading.set(true);
@@ -63,11 +137,12 @@ export class AdminSourceDashboard implements OnInit {
     this.runReason.set('');
     this.runError.set('');
     try {
-      this.detail.set(await this.api.get(id));
+      const detail = await this.api.get(id);
+      if (this.selectedId() === id) this.detail.set(detail);
     } catch (error) {
       await this.handleError(error, 'Não foi possível consultar o histórico desta fonte.');
     } finally {
-      this.detailLoading.set(false);
+      if (this.selectedId() === id) this.detailLoading.set(false);
     }
   }
 

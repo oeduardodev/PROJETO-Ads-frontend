@@ -22,6 +22,21 @@ export class AdminSourceApiService {
     return firstValueFrom(this.http.get<AdminSource[]>(this.baseUrl, { headers, params }));
   }
 
+  async authorize(sources: AdminSource[], reason: string): Promise<{ authorized: number }> {
+    const headers = await this.headers();
+    return firstValueFrom(
+      this.http.post<{ authorized: number }>(
+        `${this.baseUrl}/authorize`,
+        {
+          sources: sources.map(({ id, url }) => ({ id, url })),
+          reason,
+          confirm: true,
+        },
+        { headers },
+      ),
+    );
+  }
+
   async get(id: string): Promise<AdminSourceDetail> {
     const headers = await this.headers();
     return firstValueFrom(
