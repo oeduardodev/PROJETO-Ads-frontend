@@ -9,6 +9,38 @@ import { PUBLIC_ENVIRONMENT } from '../../core/public-environment';
 import { OFFICIAL_INSTITUTIONS, OFFICIAL_LISTINGS } from './official-links';
 
 describe('first-version official catalog', () => {
+  it('keeps the database snapshot when an older bundled file finishes last', () => {
+    TestBed.configureTestingModule({
+      providers: [
+        provideRouter([]),
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        { provide: PUBLIC_ENVIRONMENT, useValue: { apiBaseUrl: '' } },
+      ],
+    });
+    const fixture = TestBed.createComponent(OfficialCatalog);
+    fixture.detectChanges();
+    const http = TestBed.inject(HttpTestingController);
+    const checkedAt = '2026-12-28T00:00:00.000Z';
+    http.expectOne('/api/v1/official-feed').flush({
+      checkedAt,
+      sources: [],
+      items: [
+        {
+          institution: 'UFPB',
+          title: 'Novo edital de transferência',
+          url: 'https://www.prg.ufpb.br/edital/teste/',
+          category: 'Transferência',
+        },
+      ],
+    });
+    http
+      .expectOne('/official-feed.json')
+      .flush({ checkedAt: '2026-12-25T00:00:00.000Z', items: [] });
+    expect(fixture.componentInstance.refreshedAt()).toBe(checkedAt);
+    expect(fixture.componentInstance.refreshedListings()).toHaveLength(1);
+    http.verify();
+  });
   it('adds automatically selected official links and rejects external domains', () => {
     TestBed.configureTestingModule({
       providers: [

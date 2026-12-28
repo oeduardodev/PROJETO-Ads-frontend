@@ -236,6 +236,11 @@ export class OfficialCatalog implements OnInit, OnDestroy {
         .subscribe({
           next: (feed) => {
             if (!Array.isArray(feed.items)) return;
+            if (
+              this.refreshedAt() &&
+              (!feed.checkedAt || Date.parse(feed.checkedAt) <= Date.parse(this.refreshedAt()!))
+            )
+              return;
             this.staticListings.set(feed.items.filter(isOfficialListing));
             if (Array.isArray(feed.sources)) {
               this.sourceStatuses.set(feed.sources.filter(isFeedSourceStatus));
@@ -246,11 +251,29 @@ export class OfficialCatalog implements OnInit, OnDestroy {
         });
       const baseUrl = this.environment.apiBaseUrl.replace(/\/$/u, '');
       this.feedSubscription = this.http
-        .get<{ items: unknown[]; checkedAt: string | null }>(`${baseUrl}/api/v1/official-feed`)
+        .get<{ items: unknown[]; checkedAt: string | null; sources?: unknown[] }>(
+          `${baseUrl}/api/v1/official-feed`,
+        )
         .subscribe({
           next: (feed) => {
             if (!Array.isArray(feed.items)) return;
-            this.refreshedListings.set(feed.items.filter(isOfficialListing));
+            const listings = feed.items.filter(isOfficialListing);
+            if (Array.isArray(feed.sources)) {
+              if (
+                !listings.length ||
+                !feed.checkedAt ||
+                !Number.isFinite(Date.parse(feed.checkedAt))
+              )
+                return;
+              if (
+                this.refreshedAt() &&
+                Date.parse(feed.checkedAt) < Date.parse(this.refreshedAt()!)
+              )
+                return;
+              this.staticListings.set([]);
+              this.sourceStatuses.set(feed.sources.filter(isFeedSourceStatus));
+            }
+            this.refreshedListings.set(listings);
             if (
               feed.checkedAt &&
               (!this.refreshedAt() || Date.parse(feed.checkedAt) > Date.parse(this.refreshedAt()!))
