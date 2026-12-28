@@ -69,6 +69,50 @@
   }
 
   @if (!institutionsView) {
+    <section class="catalog-alerts" aria-label="Alertas de oportunidades">
+      <h2>Minhas buscas</h2>
+      <p>
+        Salve até 10 buscas. Ao voltar a esta página no mesmo navegador, você verá os novos links
+        que correspondem aos filtros.
+      </p>
+      <button
+        type="button"
+        [disabled]="!refreshedAt() || typedQuery().trim() !== query()"
+        (click)="saveAlert()"
+      >
+        Criar alerta com os filtros atuais
+      </button>
+      @if (typedQuery().trim() !== query()) {
+        <p>Clique em Buscar para aplicar o texto antes de salvar.</p>
+      }
+      <span role="status">{{ alertMessage() }}</span>
+      @for (alert of alerts(); track alert.filter) {
+        <div>
+          <strong>{{ alert.label }} · {{ alert.updates.length }} novidades</strong>
+          <button
+            type="button"
+            (click)="removeAlert(alert.filter)"
+            [attr.aria-label]="'Remover alerta ' + alert.label"
+          >
+            Remover
+          </button>
+          @if (alert.updates.length) {
+            <ul>
+              @for (item of alert.updates; track item.url) {
+                <li>
+                  <a [href]="item.url" target="_blank" rel="noopener noreferrer"
+                    >{{ item.institution }} · {{ item.title }}</a
+                  >
+                </li>
+              }
+            </ul>
+            <button type="button" (click)="markSeen(alert.filter, alert.matches)">
+              Marcar como lidas
+            </button>
+          }
+        </div>
+      }
+    </section>
     <section class="official-catalog__section" aria-labelledby="listings-title">
       <h2 id="listings-title">Processos nos sites oficiais</h2>
       <p>Links para páginas institucionais. A presença aqui não confirma inscrições abertas.</p>
@@ -90,7 +134,11 @@
               </p>
               <h3>{{ listing.title }}</h3>
               <p>{{ institutionName(listing.institution, listing.institutionId) }}</p>
-              <p>Prazo de inscrição não confirmado.</p>
+              @if (reviewed().get(listing.url); as id) {
+                <a [href]="'/oportunidades/' + id">Ver detalhes revisados</a>
+              } @else {
+                <p>Prazo de inscrição não confirmado.</p>
+              }
               @if (listing.checkedAt) {
                 <p>Fonte consultada em {{ listing.checkedAt | date: 'dd/MM/yyyy' }}.</p>
               }

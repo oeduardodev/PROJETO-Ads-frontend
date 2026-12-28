@@ -1,3 +1,39 @@
+.catalog-alerts {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 3px solid var(--color-ink);
+  background: var(--color-lilac);
+  overflow-wrap: anywhere;
+}
+.catalog-alerts h2 {
+  margin: 0;
+  font-family: var(--font-display);
+}
+.catalog-alerts button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  color: var(--color-ink);
+  padding: 0.55rem 0.8rem;
+  border: 2px solid currentColor;
+  background: var(--color-lime);
+  margin: 0.3rem 0.6rem 0.3rem 0;
+}
+.catalog-alerts button:disabled {
+  background: white;
+  cursor: default;
+}
+.catalog-alerts div {
+  border-top: 2px solid currentColor;
+  padding-top: 0.5rem;
+  margin-top: 0.75rem;
+}
+.catalog-alerts strong {
+  margin-right: 0.8rem;
+}
+.catalog-alerts a {
+  color: inherit;
+}
 .official-catalog {
   width: min(100% - 2rem, var(--content-width));
   margin-inline: auto;

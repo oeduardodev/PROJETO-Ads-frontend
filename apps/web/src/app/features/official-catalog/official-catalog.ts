@@ -12,6 +12,32 @@ import {
   type OfficialListing,
 } from './official-links';
 
+interface SavedSearch {
+  q: string;
+  uf: string;
+  category: string;
+  jurisdiction: string;
+  seen: string[];
+}
+const alertKey = 'ads.catalog.alerts.v1';
+function readSearches(): SavedSearch[] {
+  try {
+    const values = JSON.parse(localStorage.getItem(alertKey) ?? '[]');
+    if (!Array.isArray(values)) return [];
+    return values
+      .filter(
+        (s) =>
+          s &&
+          [s.q, s.uf, s.category, s.jurisdiction].every((v) => typeof v === 'string') &&
+          Array.isArray(s.seen) &&
+          s.seen.every((v: unknown) => typeof v === 'string'),
+      )
+      .slice(0, 10);
+  } catch {
+    return [];
+  }
+}
+
 const OFFICIAL_CATEGORIES = [
   'Reopção',
   'Transferência',
@@ -93,6 +119,86 @@ export class OfficialCatalog implements OnInit, OnDestroy {
   readonly state = signal('');
   readonly category = signal('');
   readonly page = signal(1);
+  readonly reviewed = signal(new Map<string, string>());
+  readonly saved = signal(readSearches());
+  readonly alertMessage = signal('');
+  readonly alerts = computed(() =>
+    this.saved().map((filter) => {
+      const seen = new Set(filter.seen);
+      const matches = this.allListings().filter((item) => {
+        const inst = listingInstitution(item);
+        return (
+          inst &&
+          (!filter.uf || filter.uf === inst.state) &&
+          (!filter.category || filter.category === item.category) &&
+          (!filter.jurisdiction || filter.jurisdiction === inst.jurisdiction) &&
+          this.matchesText(
+            [item.title, item.category, inst.name, inst.acronym, inst.city].join(' '),
+            filter.q,
+          )
+        );
+      });
+      return {
+        filter,
+        label:
+          [filter.q, filter.uf, filter.category, filter.jurisdiction].filter(Boolean).join(' · ') ||
+          'Todas as oportunidades',
+        matches,
+        updates: matches.filter((item) => !seen.has(item.url)),
+      };
+    }),
+  );
+  private persist(values: SavedSearch[], message: string) {
+    try {
+      localStorage.setItem(alertKey, JSON.stringify(values));
+      this.saved.set(values);
+      this.alertMessage.set(message);
+    } catch {
+      this.alertMessage.set(
+        'O navegador bloqueou o armazenamento. Habilite os dados locais e tente novamente.',
+      );
+    }
+  }
+  saveAlert() {
+    const filter = {
+      q: this.query(),
+      uf: this.state(),
+      category: this.category(),
+      jurisdiction: this.jurisdiction(),
+    };
+    if (
+      this.saved().some(
+        (s) =>
+          s.q === filter.q &&
+          s.uf === filter.uf &&
+          s.category === filter.category &&
+          s.jurisdiction === filter.jurisdiction,
+      )
+    ) {
+      this.alertMessage.set('Essa busca já está salva.');
+      return;
+    }
+    if (this.saved().length >= 10) {
+      this.alertMessage.set('Remova um alerta para salvar outra busca.');
+      return;
+    }
+    this.persist(
+      [...this.saved(), { ...filter, seen: this.listings().map((i) => i.url) }],
+      'Alerta salvo neste navegador.',
+    );
+  }
+  removeAlert(filter: SavedSearch) {
+    this.persist(
+      this.saved().filter((s) => s !== filter),
+      'Alerta removido.',
+    );
+  }
+  markSeen(filter: SavedSearch, items: OfficialListing[]) {
+    this.persist(
+      this.saved().map((s) => (s === filter ? { ...filter, seen: items.map((i) => i.url) } : s)),
+      'Novidades marcadas como lidas.',
+    );
+  }
   readonly pageSize = 24;
   readonly states = [...new Set(OFFICIAL_INSTITUTIONS.map((item) => item.state))].sort();
   readonly totalInstitutions = OFFICIAL_INSTITUTIONS.length;
@@ -179,9 +285,9 @@ export class OfficialCatalog implements OnInit, OnDestroy {
     );
   }
 
-  private matchesText(text: string): boolean {
+  private matchesText(text: string, query = this.query()): boolean {
     const normalized = normalizeOfficialSearch(text);
-    return normalizeOfficialSearch(this.query())
+    return normalizeOfficialSearch(query)
       .trim()
       .split(/\s+/u)
       .every((word) => normalized.includes(word));
@@ -272,6 +378,18 @@ export class OfficialCatalog implements OnInit, OnDestroy {
                 return;
               this.staticListings.set([]);
               this.sourceStatuses.set(feed.sources.filter(isFeedSourceStatus));
+            }
+            if ('reviewed' in feed && Array.isArray(feed.reviewed)) {
+              const links = new Map<string, string>();
+              for (const entry of feed.reviewed) {
+                if (
+                  typeof entry?.url === 'string' &&
+                  typeof entry?.id === 'string' &&
+                  /^[a-f0-9-]{36}$/i.test(entry.id)
+                )
+                  links.set(entry.url, entry.id);
+              }
+              this.reviewed.set(links);
             }
             this.refreshedListings.set(listings);
             if (
