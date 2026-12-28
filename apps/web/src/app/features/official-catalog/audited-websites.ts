@@ -37,7 +37,7 @@ export const AUDITED_INSTITUTIONAL_WEBSITES: Readonly<Record<number, string>> = 
   367: 'https://unimontes.br/',
   409: 'https://upe.br/',
   431: 'https://www.famema.br/',
-  441: 'https://www.unc.br/',
+  441: 'https://unc.br/',
   530: 'https://fames.es.gov.br/',
   548: 'https://portalpadrao.ufma.br/',
   549: 'https://www.ufac.br/',

@@ -1,4 +1,6 @@
 import { readFile, rename, writeFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import { resolve } from 'node:path';
 import { randomUUID, createHash } from 'node:crypto';
 import { classifyBatch } from './feed-classifier.mjs';
@@ -44,11 +46,7 @@ const selectionPortals = [
     'https://servicos.ufal.br/orgaos/departamento-de-registro-e-controle-academico-drca/ingressar-na-ufal-por-meio-de-transferencia',
     'Transferência externa para cursos de graduação',
   ],
-  [
-    2,
-    'https://unb.br/docente-vida-academica/graduacao/formas-de-ingresso/2-publicacoes/570-transferencia-facultativa',
-    'Transferência facultativa para graduação',
-  ],
+  [2, 'https://saa.unb.br/transferencia-facultativa/', 'Transferência facultativa para graduação'],
   [
     569,
     'https://www.ceps.ufpa.br/index.php/moba2027',
@@ -98,8 +96,8 @@ const selectionPortals = [
   ],
   [
     586,
-    'https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2',
-    'Editais de vagas ociosas para graduação 2026/2',
+    'https://acessograduacao.ufrj.br/',
+    'Acesso à graduação e processos de vagas ociosas da UFRJ',
   ],
   [
     9,
@@ -117,7 +115,7 @@ const sources = [
       institutionId: item.id,
       acronym: item.acronym,
       state: item.state,
-      url: new URL(item.website).origin + '/',
+      url: item.id === 441 ? 'https://unc.br/' : new URL(item.website).origin + '/',
       wordpress: item.wordpressSearchApi,
       rss: item.rssFeed,
       sitemap: item.sitemap,
@@ -153,6 +151,49 @@ if (maxSources < sources.length && !dryRun) {
 const robotsCache = new Map();
 let geminiRateLimited = false;
 
+// Some university servers omit the intermediate. Give the platform TLS
+// implementation a chance to build the chain, keeping verification enabled.
+async function sourceFetch(url, options) {
+  try {
+    return await fetch(url, options);
+  } catch (err) {
+    if (err.cause?.code !== 'UNABLE_TO_VERIFY_LEAF_SIGNATURE') throw err;
+    const { stdout } = await promisify(execFile)(
+      process.platform === 'win32' ? 'curl.exe' : 'curl',
+      [
+        '--disable',
+        '--globoff',
+        '--silent',
+        '--show-error',
+        '--proto',
+        '=https',
+        '--max-time',
+        '10',
+        '--max-filesize',
+        '1500000',
+        '--user-agent',
+        options.headers['user-agent'],
+        '--header',
+        'Accept: ' + (options.headers.accept ?? 'text/plain'),
+        '--write-out',
+        '\n%{http_code} %{content_type}',
+        '--url',
+        String(url),
+      ],
+      { encoding: 'buffer', maxBuffer: 1510000, signal: options.signal },
+    );
+    const cut = stdout.lastIndexOf(10);
+    const metadata = stdout.subarray(cut + 1).toString();
+    const status = Number(metadata.slice(0, 3));
+    const response = new Response(
+      [204, 205, 304].includes(status) ? null : stdout.subarray(0, cut),
+      { status, headers: { 'content-type': metadata.slice(4) } },
+    );
+    Object.defineProperty(response, 'url', { value: String(url) });
+    return response;
+  }
+}
+
 async function robotsAllows(url, source) {
   const host = new URL(source.url).hostname;
   if (!robotsCache.has(host)) {
@@ -160,10 +201,12 @@ async function robotsAllows(url, source) {
       host,
       (async () => {
         try {
-          const response = await fetch(`https://${host}/robots.txt`, {
-            signal: AbortSignal.timeout(5_000),
-            headers: { 'user-agent': 'AlemDoSiSU-OfficialFeed/1.0' },
-          });
+          const response = await fetchWithBackoff(() =>
+            sourceFetch(`https://${host}/robots.txt`, {
+              signal: AbortSignal.timeout(10_000),
+              headers: { 'user-agent': 'AlemDoSiSU-OfficialFeed/1.0' },
+            }),
+          );
           if (response.status === 404) return '';
           if (!response.ok || new URL(response.url).hostname !== host) return null;
           if (Number(response.headers.get('content-length')) > 100_000) return null;
@@ -185,7 +228,7 @@ async function robotsAllows(url, source) {
 async function responseText(url, source, accept, maxBytes = 500_000) {
   if (!(await robotsAllows(url, source))) throw new Error('ROBOTS_DISALLOW');
   const response = await fetchWithBackoff(() =>
-    fetch(url, {
+    sourceFetch(url, {
       signal: AbortSignal.timeout(12_000),
       redirect: 'follow',
       headers: { accept, 'user-agent': 'AlemDoSiSU-OfficialFeed/1.0' },
@@ -268,11 +311,20 @@ async function sitemapCandidates(source) {
 }
 
 async function htmlCandidates(source) {
-  const response = await responseText(source.url, source, 'text/html', 1_000_000);
+  const response = await responseText(
+    source.url,
+    source,
+    'text/html',
+    source.key === '586:selection' ? 1_500_000 : 1_000_000,
+  );
   if (!response.contentType.includes('text/html')) throw new Error('NOT_HTML');
   return [
     ...(source.title ? [{ title: source.title, url: source.url }] : []),
-    ...parseHtmlCandidates(response.text, source.url),
+    ...parseHtmlCandidates(response.text, source.url).filter(
+      (candidate) =>
+        source.key !== '586:selection' ||
+        !/editais-de-vagas-ociosas-202[67]-[12]\/?$/iu.test(candidate.url),
+    ),
   ];
 }
 
@@ -435,7 +487,18 @@ async function update() {
     itemsBySource.get(key).push(item);
   }
   const statuses = new Map(previous.sources.map((item) => [item.key, item]));
-  const selectedSources = sources.slice(0, maxSources);
+  const requestedKeys = process.argv
+    .find((arg) => arg.startsWith('--sources='))
+    ?.slice(10)
+    .split(',');
+  const selectedSources = requestedKeys
+    ? sources.filter((s) => requestedKeys.includes(s.key))
+    : sources.slice(0, maxSources);
+  if (
+    requestedKeys &&
+    (!previous.sources?.length || requestedKeys.length !== selectedSources.length)
+  )
+    throw new Error('Partial refresh requires valid source keys and a previous snapshot');
   let cursor = 0;
   let completed = 0;
   await Promise.all(
@@ -448,6 +511,8 @@ async function update() {
           statuses.get(source.key) ?? {},
           now,
         );
+        if (statuses.get(source.key)?.url !== source.url && result.status.error)
+          throw new Error('Replacement source unavailable: ' + source.key);
         const previousByUrl = new Map(
           (itemsBySource.get(source.key) ?? []).map((item) => [item.url, item]),
         );

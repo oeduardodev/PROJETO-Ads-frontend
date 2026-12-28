@@ -9,6 +9,32 @@ import { PUBLIC_ENVIRONMENT } from '../../core/public-environment';
 import { OFFICIAL_INSTITUTIONS, OFFICIAL_LISTINGS } from './official-links';
 
 describe('first-version official catalog', () => {
+  it('tracks unseen links for a saved filter across visits and allows removal', () => {
+    localStorage.removeItem('ads.catalog.alerts.v1');
+    TestBed.configureTestingModule({ providers: [provideRouter([])] });
+    const first = TestBed.createComponent(OfficialCatalog).componentInstance;
+    first.query.set('UFPB');
+    first.saveAlert();
+    first.saveAlert();
+    expect(first.saved()).toHaveLength(1);
+    const second = TestBed.createComponent(OfficialCatalog).componentInstance;
+    expect(second.alerts()[0].updates).toHaveLength(0);
+    second.refreshedListings.set([
+      {
+        institution: 'UFPB',
+        category: 'Transferência',
+        url: 'https://www.prg.ufpb.br/edital/novo/',
+        title: 'Transferência 2027',
+      },
+    ]);
+    const alert = second.alerts()[0];
+    expect(alert.updates).toHaveLength(1);
+    second.markSeen(alert.filter, alert.matches);
+    expect(second.alerts()[0].updates).toHaveLength(0);
+    second.removeAlert(second.saved()[0]);
+    expect(second.alerts()).toHaveLength(0);
+    localStorage.removeItem('ads.catalog.alerts.v1');
+  });
   it('keeps the database snapshot when an older bundled file finishes last', () => {
     TestBed.configureTestingModule({
       providers: [
@@ -199,7 +225,7 @@ describe('first-version official catalog', () => {
 
   it('links only to the exact official domains of the listed institutions', () => {
     const domains: Record<string, string> = {
-      UNB: 'unb.br',
+      UNB: 'saa.unb.br',
       UFS: 'prograd.ufs.br',
       UFOP: 'prograd.ufop.br',
       UFV: 'www2.pse.ufv.br',

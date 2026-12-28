@@ -30,7 +30,7 @@ export interface OfficialListing {
 // URLs point to pages on the institutions' own domains. Dates, vacancies and
 // eligibility must be checked on those pages; they are deliberately not copied here.
 const SELECTION_PORTALS: Record<number, string> = {
-  2: 'https://unb.br/docente-vida-academica/graduacao/formas-de-ingresso/2-publicacoes/570-transferencia-facultativa',
+  2: 'https://saa.unb.br/transferencia-facultativa/',
   3: 'https://prograd.ufs.br/pagina/33013-editais-prograd-2026',
   6: 'https://prograd.ufop.br/processos-seletivos/reingresso-transferencia-reopcao/processo-seletivo-ocupacao-de-vagas-residuais',
   8: 'https://www2.pse.ufv.br/?page_id=38',
@@ -39,7 +39,7 @@ const SELECTION_PORTALS: Record<number, string> = {
   573: 'https://ps.ufes.br/psvo2026',
   584: 'https://prograd.ufg.br/n/204436-edital-de-preenchimento-de-vagas-remanescentes-para-portador-de-diploma',
   585: 'https://dae.ufsc.br/transferencias-e-retornos/',
-  586: 'https://acessograduacao.ufrj.br/periodo-2026-1/editais-acesso-2026/editais-de-vagas-ociosas-2026-2',
+  586: 'https://acessograduacao.ufrj.br/',
   549: 'https://www3.ufac.br/prograd/processo-seletivo-para-preenchimento-de-vagas-residuais',
   569: 'https://www.ceps.ufpa.br/index.php/moba2027',
   570: 'https://comperve.ufrn.br/conteudo/extravestibular.php',
