@@ -1,6 +1,11 @@
 name: Update official feed
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/official-feed.yml'
+      - 'apps/web/public/official-feed.json'
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:
@@ -24,6 +29,7 @@ jobs:
         with:
           node-version: 24.15.0
       - name: Refresh public snapshot
+        if: github.event_name != 'push'
         env:
           LLM_PROVIDER_KEY: ${{ secrets.LLM_PROVIDER_KEY }}
         run: node scripts/update-official-feed.mjs
@@ -32,6 +38,7 @@ jobs:
       - name: Validate generated snapshot
         run: node scripts/validate-official-feed.mjs
       - name: Commit changed snapshot
+        if: github.event_name != 'push'
         run: |
           if git diff --quiet -- apps/web/public/official-feed.json; then
             echo 'Snapshot unchanged'
