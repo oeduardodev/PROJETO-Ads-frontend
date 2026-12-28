@@ -16,6 +16,23 @@ export class AdminSourceApiService {
     return `${this.environment.apiBaseUrl.replace(/\/$/u, '')}/api/v1/admin/sources`;
   }
 
+  async catalogStatus(): Promise<Map<string, boolean> | null> {
+    const base = this.environment.apiBaseUrl.replace(/\/$/u, '');
+    try {
+      const result = await firstValueFrom(
+        this.http.get<{ sources?: { url?: string; error?: string | null }[] }>(
+          `${base}/api/v1/official-feed`,
+          { timeout: 5000 },
+        ),
+      );
+      const status = new Map<string, boolean>();
+      for (const row of result.sources ?? []) if (row.url) status.set(row.url, !row.error);
+      return status.size ? status : null;
+    } catch {
+      return null;
+    }
+  }
+
   async list(page = 1): Promise<AdminSource[]> {
     const headers = await this.headers();
     const params = new HttpParams().set('page', page).set('page_size', 100);

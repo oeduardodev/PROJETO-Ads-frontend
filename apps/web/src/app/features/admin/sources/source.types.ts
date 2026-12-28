@@ -3,6 +3,7 @@ export interface AdminSource {
   institutionId: string;
   institution?: { acronym: string };
   canAuthorize?: boolean;
+  warning?: string;
   allowedDomainId: string;
   url: string;
   kind: string;

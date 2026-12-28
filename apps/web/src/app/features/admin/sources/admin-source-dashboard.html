@@ -60,6 +60,21 @@
           </button>
         }
       </div>
+      @if (catalogUnavailable()) {
+        <p role="status">Não foi possível conferir a última coleta do catálogo.</p>
+      } @else if (flagged().length) {
+        <div class="source-batch__warnings">
+          <span
+            >{{ flagged().length }} com falha de coleta ou fora do catálogo atual. Confira os avisos
+            no início da lista.</span
+          >
+          @if (!confirming()) {
+            <button class="source-cancel-button" type="button" (click)="unmarkFlagged()">
+              Desmarcar com aviso
+            </button>
+          }
+        </div>
+      }
       @if (confirming()) {
         <form class="source-confirm" (submit)="$event.preventDefault(); authorize()">
           <h4>
@@ -73,6 +88,9 @@
           <ul class="source-batch__review" aria-label="Fontes selecionadas">
             @for (item of selection(); track item.id) {
               <li>
+                @if (item.warning) {
+                  <strong class="source-inline-error">{{ item.warning }} · </strong>
+                }
                 <strong>{{ item.institution?.acronym }}</strong>
                 <a [href]="safeHttpsUrl(item.url)" target="_blank" rel="noopener noreferrer"
                   >{{ item.url }} ↗</a
@@ -173,6 +191,9 @@
                     source.health
                   }}</span>
                 </span>
+                @if (source.warning) {
+                  <span class="source-inline-error">{{ source.warning }}</span>
+                }
                 <span class="source-card__url">{{ source.url }}</span>
                 <span class="source-card__meta">{{ source.kind }} · {{ source.status }}</span>
                 <span class="source-card__meta"

@@ -192,6 +192,20 @@
   border: 3px solid var(--color-ink);
 }
 
+.source-batch__warnings {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 0.75rem;
+  border: 2px solid var(--color-ink);
+  border-top: 0;
+  background: #fff3c4;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
 .source-batch__bar label {
   font-weight: 900;
   cursor: pointer;

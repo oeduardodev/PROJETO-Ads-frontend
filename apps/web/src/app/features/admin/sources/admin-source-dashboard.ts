@@ -20,6 +20,8 @@ export class AdminSourceDashboard implements OnInit {
   readonly allMarked = computed(
     () => this.eligible().length > 0 && this.selection().length === this.eligible().length,
   );
+  readonly catalogUnavailable = signal(false);
+  readonly flagged = computed(() => this.selection().filter((row) => row.warning));
   readonly confirming = signal(false);
   readonly verified = signal(false);
   readonly reason = signal('');
@@ -56,13 +58,26 @@ export class AdminSourceDashboard implements OnInit {
     this.sources.set([]);
     this.detail.set(null);
     try {
+      const statusRequest = this.api.catalogStatus();
       const pages = new Map<string, AdminSource>();
       for (let page = 1; ; page++) {
         const items = await this.api.list(page);
         for (const item of items) pages.set(item.id, item);
         if (items.length < 100) break;
       }
-      const rows = [...pages.values()];
+      const status = await statusRequest;
+      this.catalogUnavailable.set(!status);
+      const rows = [...pages.values()]
+        .map((row) => ({
+          ...row,
+          warning:
+            !status || status.get(row.url)
+              ? undefined
+              : status.has(row.url)
+                ? 'Falha na última coleta'
+                : 'Fora do catálogo atual',
+        }))
+        .sort((a, b) => Number(Boolean(b.warning)) - Number(Boolean(a.warning)));
       this.sources.set(rows);
       const id = rows.find((row) => row.id === this.selectedId())?.id ?? rows[0]?.id ?? null;
       this.selectedId.set(id);
@@ -87,6 +102,17 @@ export class AdminSourceDashboard implements OnInit {
     if (check) selected.add(row.id);
     else selected.delete(row.id);
     this.marked.set(selected);
+  }
+
+  unmarkFlagged(): void {
+    if (this.confirming() || this.authorizing()) return;
+    this.marked.set(
+      new Set(
+        this.selection()
+          .filter((row) => !row.warning)
+          .map((row) => row.id),
+      ),
+    );
   }
 
   cancelAuthorization(): void {

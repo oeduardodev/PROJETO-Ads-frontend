@@ -61,6 +61,7 @@ describe('admin source dashboard', () => {
   async function setup() {
     const api = {
       list: vi.fn().mockResolvedValue([source]),
+      catalogStatus: vi.fn().mockResolvedValue(null),
       get: vi.fn().mockResolvedValue(detail),
       authorize: vi.fn().mockResolvedValue({ authorized: 1 }),
       run: vi.fn().mockResolvedValue({ sourceId, jobId: 'manual-job-1', state: 'queued' }),
@@ -121,6 +122,27 @@ describe('admin source dashboard', () => {
     expect(api.authorize).toHaveBeenCalledExactlyOnceWith([other], 'Revisei os editais públicos.');
     expect(component.message()).toContain('1 fonte autorizada');
     expect(component.selection()).toEqual([]);
+  });
+
+  it('can unmark failed and superseded URLs without losing the rest of the selection', async () => {
+    const { fixture, api } = await setup();
+    const component = fixture.componentInstance;
+    const ready = { ...source, canAuthorize: true, status: 'DRAFT' };
+    const failed = { ...ready, id: 'failed', url: ready.url + '/failed' };
+    const older = { ...ready, id: 'older', url: ready.url + '/older' };
+    api.list.mockResolvedValue([ready, failed, older]);
+    api.catalogStatus.mockResolvedValue(
+      new Map([
+        [ready.url, true],
+        [failed.url, false],
+      ]),
+    );
+    await component.load();
+    component.markAll(true);
+    expect(component.selection().length).toBe(3);
+    expect(component.flagged().map((r) => r.id)).toEqual(['failed', 'older']);
+    component.unmarkFlagged();
+    expect(component.selection().map((r) => r.id)).toEqual([ready.id]);
   });
 
   it('cancels a batch without sending or keeping a confirmation', async () => {
