@@ -117,6 +117,30 @@
           </div>
         </header>
 
+        @if (process.feedSource && process.ingestionState === 'NEEDS_REVIEW') {
+          <section class="review-panel">
+            <h4>Conferência da fonte</h4>
+            <p>
+              <a [href]="safeHttpsUrl(process.feedSource)" target="_blank" rel="noopener noreferrer"
+                >Abrir fonte da instituição</a
+              >
+              ·
+              <a [href]="safeHttpsUrl(process.feedUrl)" target="_blank" rel="noopener noreferrer"
+                >Abrir documento original</a
+              >
+            </p>
+            <p>
+              Apenas administradores podem autorizar coleta neste domínio. Verifique a instituição,
+              a fonte e as permissões antes de continuar.
+            </p>
+            @if (process.inspection) {
+              <p>Última leitura · {{ process.inspection }}</p>
+            }
+            <button type="button" class="admin-action" [disabled]="busy()" (click)="inspect()">
+              Autorizar fonte e ler documento
+            </button>
+          </section>
+        }
         @if (process.demoHistorical) {
           <p class="review-banner review-banner--historical" role="note">
             Demonstração histórica. Este registro permanece em rascunho e não representa uma

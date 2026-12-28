@@ -6,4 +6,5 @@ export const environment: PublicEnvironment = {
   publicSiteUrl: '',
   catalogEnabled: false,
   adminOidc: null,
+  localAdminAccess: true,
 };

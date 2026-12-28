@@ -1,4 +1,5 @@
 export interface AdminReviewQueueItem {
+  feedTitle?: string | null;
   id: string;
   noticeCode: string | null;
   noticeYear: number | null;
@@ -32,6 +33,10 @@ export interface ReviewEvidence {
 }
 
 export interface AdminProcessDetail {
+  feedTitle?: string | null;
+  feedSource?: string | null;
+  feedUrl?: string | null;
+  inspection?: string | null;
   id: string;
   institutionId: string;
   institution: { id: string; name: string; acronym: string };

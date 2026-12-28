@@ -24,6 +24,22 @@ export class AdminLogin implements OnInit {
     }
   }
 
+  async redeem(event: Event, input: HTMLInputElement): Promise<void> {
+    event.preventDefault();
+    if (this.busy()) return;
+    this.busy.set(true);
+    this.error.set(false);
+    try {
+      await this.session.redeem(input.value);
+      await this.router.navigateByUrl(this.returnUrl, { replaceUrl: true });
+    } catch {
+      this.error.set(true);
+    } finally {
+      input.value = '';
+      this.busy.set(false);
+    }
+  }
+
   async enter(): Promise<void> {
     if (!this.session.configured || this.busy()) return;
     this.error.set(false);

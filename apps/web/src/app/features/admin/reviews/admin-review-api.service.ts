@@ -86,6 +86,17 @@ export class AdminReviewApiService {
     );
   }
 
+  async inspect(id: string, expectedReviewVersion: number, reason: string) {
+    const headers = await this.headers();
+    return firstValueFrom(
+      this.http.post<{ inspection: string }>(
+        this.baseUrl + '/processes/' + encodeURIComponent(id) + '/inspect',
+        { confirm: true, reason, expectedReviewVersion },
+        { headers },
+      ),
+    );
+  }
+
   async get(id: string): Promise<AdminProcessDetail> {
     const headers = await this.headers();
     return firstValueFrom(

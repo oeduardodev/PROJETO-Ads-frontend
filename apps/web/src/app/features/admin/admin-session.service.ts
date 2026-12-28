@@ -31,6 +31,21 @@ export class AdminSessionService {
   private readonly environment = inject(PUBLIC_ENVIRONMENT);
   private readonly platformId = inject(PLATFORM_ID);
   private readonly manager = this.createManager();
+  readonly localEnabled = this.environment.localAdminAccess === true;
+  private localToken: { token: string; expiresAt: string } | null = null;
+
+  async redeem(code: string): Promise<void> {
+    if (!this.localEnabled) throw new Error('Local login disabled');
+    const response = await fetch('/api/v1/admin/access/exchange', {
+      method: 'POST',
+      redirect: 'error',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ code: code.trim() }),
+    });
+    if (!response.ok) throw new Error('Invalid code');
+    this.localToken = await response.json();
+    this.state.set('authenticated');
+  }
 
   readonly state = signal<AdminSessionState>(this.manager ? 'anonymous' : 'unconfigured');
 
@@ -39,6 +54,11 @@ export class AdminSessionService {
   }
 
   async accessToken(): Promise<string | null> {
+    if (this.localToken) {
+      if (Date.parse(this.localToken.expiresAt) > Date.now()) return this.localToken.token;
+      this.localToken = null;
+      this.state.set('expired');
+    }
     if (!this.manager) return null;
     try {
       const user = await this.manager.getUser();
@@ -88,6 +108,15 @@ export class AdminSessionService {
   }
 
   async signOut(): Promise<void> {
+    if (this.localToken) {
+      const { token } = this.localToken;
+      this.localToken = null;
+      await fetch('/api/v1/admin/access/logout', {
+        method: 'POST',
+        headers: { authorization: 'Bearer ' + token },
+        redirect: 'error',
+      }).catch(() => undefined);
+    }
     if (this.manager) await this.manager.removeUser();
     this.state.set(this.manager ? 'anonymous' : 'unconfigured');
   }

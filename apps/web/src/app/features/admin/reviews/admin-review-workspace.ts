@@ -195,9 +195,38 @@ export class AdminReviewWorkspace implements OnInit {
     this.selectedEvidenceIds.set([...current]);
   }
 
+  async inspect(): Promise<void> {
+    const detail = this.detail();
+    if (!detail?.feedSource || this.busy()) return;
+    const reason = window.prompt(
+      'Confirme que a instituição e a fonte são oficiais e que você verificou a autorização para coleta periódica neste domínio, leitura em memória e análise de trechos pela IA. Registre a justificativa para ativar a fonte e ler o documento.',
+    );
+    if (!reason?.trim()) return;
+    this.busy.set(true);
+    this.actionMessage.set('');
+    try {
+      const result = await this.api.inspect(detail.id, detail.reviewVersion, reason);
+      await this.loadDetail(detail.id);
+      this.actionMessage.set('Leitura concluída. ' + result.inspection);
+    } catch (error) {
+      await this.handleError(
+        error,
+        'Falha na leitura. Confira o acesso ao site e o estado da fonte antes de tentar novamente.',
+      );
+    } finally {
+      this.busy.set(false);
+    }
+  }
+
   async approve(): Promise<void> {
     const detail = this.detail();
     if (!detail || !this.canApprove()) return;
+    if (detail.feedUrl && (detail.tuitionFree !== true || detail.regularSisuFlow !== false)) {
+      this.actionError.set(
+        'Confirme a gratuidade e a participação fora do SiSU regular nas correções antes de aprovar.',
+      );
+      return;
+    }
     this.busy.set(true);
     this.actionError.set('');
     try {
@@ -341,9 +370,10 @@ export class AdminReviewWorkspace implements OnInit {
       : id;
   }
 
-  queueLabel(item: Pick<AdminReviewQueueItem, 'noticeCode' | 'noticeYear'>): string {
+  queueLabel(item: Pick<AdminReviewQueueItem, 'noticeCode' | 'noticeYear' | 'feedTitle'>): string {
     return (
       [item.noticeCode, item.noticeYear].filter((value) => value !== null).join(' / ') ||
+      item.feedTitle ||
       'Edital sem identificação'
     );
   }

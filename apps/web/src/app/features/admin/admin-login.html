@@ -1,17 +1,40 @@
 <main id="conteudo" class="admin-entry" aria-labelledby="admin-login-title">
   <div class="admin-entry__badge">Área de curadoria</div>
   <h1 id="admin-login-title">Acesso ao painel</h1>
-  <p>
-    Fontes, evidências e decisões são revisadas por pessoas autorizadas. O acesso usa a identidade
-    institucional configurada para a equipe.
-  </p>
+  <p>Acesso exclusivo para a equipe que revisa fontes e editais.</p>
 
-  @if (!session.configured) {
+  @if (session.localEnabled) {
+    <form class="admin-note" (submit)="redeem($event, code)">
+      <label for="access-code">Código de uso único</label>
+      <p>
+        Gere o código no computador autorizado. Ele vale por 5 minutos. A sessão dura 30 minutos e
+        termina nesta aba ao recarregar.
+      </p>
+      <input
+        #code
+        id="access-code"
+        type="password"
+        required
+        autocomplete="one-time-code"
+        spellcheck="false"
+        maxlength="60"
+      />
+      <button type="submit" class="admin-action" [disabled]="busy()">
+        {{ busy() ? 'Verificando…' : 'Entrar no painel' }}
+      </button>
+      @if (error()) {
+        <p role="alert">
+          Código inválido, expirado ou já usado. Gere outro código e tente novamente.
+        </p>
+      }
+    </form>
+  }
+  @if (!session.configured && !session.localEnabled) {
     <div class="admin-note" role="status">
       O provedor de identidade administrativa ainda não foi configurado. A área de curadoria não
       está disponível nesta instalação.
     </div>
-  } @else {
+  } @else if (session.configured) {
     @if (session.state() === 'expired') {
       <p class="admin-note" role="status">Sua sessão expirou. Entre novamente para continuar.</p>
     }

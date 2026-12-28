@@ -61,6 +61,15 @@
   line-height: 1.5;
 }
 
+.admin-entry form input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.8rem 0;
+  border: 2px solid var(--color-ink);
+  font: inherit;
+}
 .admin-note {
   max-width: 38rem;
   margin: 1.6rem 0;
