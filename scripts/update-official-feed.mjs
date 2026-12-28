@@ -1,6 +1,7 @@
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { randomUUID } from 'node:crypto';
+import { randomUUID, createHash } from 'node:crypto';
+import { classifyBatch } from './feed-classifier.mjs';
 import {
   CATEGORIES,
   fetchWithBackoff,
@@ -163,17 +164,19 @@ async function robotsAllows(url, source) {
             signal: AbortSignal.timeout(5_000),
             headers: { 'user-agent': 'AlemDoSiSU-OfficialFeed/1.0' },
           });
-          if (!response.ok || new URL(response.url).hostname !== host) return '';
-          if (Number(response.headers.get('content-length')) > 100_000) return '';
+          if (response.status === 404) return '';
+          if (!response.ok || new URL(response.url).hostname !== host) return null;
+          if (Number(response.headers.get('content-length')) > 100_000) return null;
           const body = await response.text();
-          return body.length <= 100_000 ? body : '';
+          return body.length <= 100_000 ? body : null;
         } catch {
-          return '';
+          return null;
         }
       })(),
     );
   }
   const content = await robotsCache.get(host);
+  if (content === null) throw new Error('ROBOTS_UNAVAILABLE');
   if (!content) return true;
   const target = new URL(url);
   return robotsAllowsPath(content, target.pathname + target.search);
@@ -274,11 +277,17 @@ async function htmlCandidates(source) {
 }
 
 async function classifyWithGemini(source, items) {
-  const key = process.env.LLM_PROVIDER_KEY;
-  if (!key || !items.length) return { items, status: key ? 'no_candidates' : 'no_key' };
+  const key = process.env.LLM_PROVIDER_KEY?.trim();
+  const remote = process.env.GITHUB_ACTIONS === 'true';
+  if (!items.length) return { items, status: 'no_candidates' };
+  if (!remote && !key) return { items, status: 'no_key' };
   if (geminiRateLimited) return { items, status: 'quota_fallback' };
   const candidates = items.slice(0, 35);
   try {
+    if (remote) {
+      const selected = await classifyBatch(source.key, candidates);
+      return { items: selected, status: 'confirmed' };
+    }
     const response = await fetch(
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',
       {
@@ -325,6 +334,7 @@ async function classifyWithGemini(source, items) {
     );
     return { items: candidates.filter((_, id) => ids.has(id)), status: 'confirmed' };
   } catch (error) {
+    if (error?.message === 'CLASSIFIER_HTTP_429') geminiRateLimited = true;
     return { items, status: error instanceof Error ? error.message.slice(0, 60) : 'GEMINI_ERROR' };
   }
 }
@@ -338,7 +348,7 @@ async function collect(source, previousItems, previousStatus, now) {
     [source.wordpress, 'wordpress', wordpressCandidates],
     [source.rss, 'rss', rssCandidates],
     [source.sitemap, 'sitemap', sitemapCandidates],
-    [source.html, 'html', htmlCandidates],
+    [true, 'html', htmlCandidates],
   ]) {
     if (!enabled) continue;
     attempted.push(name);
@@ -348,6 +358,7 @@ async function collect(source, previousItems, previousStatus, now) {
       if (validatedItems(raw, source, now).length) break;
     } catch (error) {
       lastError = error instanceof Error ? error.message.slice(0, 80) : 'FETCH_ERROR';
+      if (['HTTP_401', 'HTTP_403', 'HTTP_429', 'ROBOTS_UNAVAILABLE'].includes(lastError)) break;
     }
   }
   if (!method) {
@@ -367,7 +378,18 @@ async function collect(source, previousItems, previousStatus, now) {
     };
   }
   const deterministic = validatedItems(raw, source, now);
-  const ai = await classifyWithGemini(source, deterministic);
+  const fingerprint = createHash('sha256')
+    .update(JSON.stringify(deterministic.map((i) => [i.url, i.title])))
+    .digest('hex');
+  const ai =
+    previousStatus.fingerprint === fingerprint &&
+    previousStatus.aiStatus === 'confirmed' &&
+    Array.isArray(previousStatus.selectedUrls)
+      ? {
+          status: 'confirmed',
+          items: deterministic.filter((i) => previousStatus.selectedUrls.includes(i.url)),
+        }
+      : await classifyWithGemini(source, deterministic);
   const items = ai.status === 'confirmed' ? ai.items : deterministic;
   return {
     items: items.length ? items : previousItems,
@@ -385,6 +407,8 @@ async function collect(source, previousItems, previousStatus, now) {
       candidateCount: raw.length,
       resultCount: items.length,
       aiStatus: ai.status,
+      fingerprint,
+      selectedUrls: ai.status === 'confirmed' ? ai.items.map((i) => i.url) : undefined,
     },
   };
 }

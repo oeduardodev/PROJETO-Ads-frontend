@@ -19,6 +19,9 @@ concurrency:
 
 jobs:
   update:
+    permissions:
+      contents: write
+      id-token: write
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -30,9 +33,18 @@ jobs:
           node-version: 24.15.0
       - name: Refresh public snapshot
         if: github.event_name != 'push'
-        env:
-          LLM_PROVIDER_KEY: ${{ secrets.LLM_PROVIDER_KEY }}
-        run: node scripts/update-official-feed.mjs
+        run: node --use-system-ca scripts/update-official-feed.mjs
+      - name: Verify authenticated classification on workflow changes
+        if: github.event_name == 'push'
+        run: |
+          node --input-type=module <<'NODE'
+          import {classifyBatch} from './scripts/feed-classifier.mjs';
+          import {readFile} from 'node:fs/promises';
+          const feed=JSON.parse(await readFile('apps/web/public/official-feed.json','utf8'));
+          const item=feed.items.find(i=>i.pageKind==='edital');
+          const result=await classifyBatch(item.sourceKey,[item]);
+          console.log('Classification completed',result.length);
+          NODE
       - name: Validate feed rules
         run: node --test scripts/official-feed-core.test.mjs
       - name: Validate generated snapshot
