@@ -7,9 +7,23 @@ import {
   parseHtmlCandidates,
   parseRssCandidates,
   parseSitemapCandidates,
+  readRobots,
   robotsAllowsPath,
   validatedItems,
 } from './official-feed-core.mjs';
+
+test('robots keeps access denials and rejects foreign redirects even on 404', async () => {
+  const host = 'portal.edu.br';
+  const result = (status, origin = 'https://' + host) =>
+    Object.defineProperty(new Response('Disallow: /', { status }), 'url', {
+      value: origin + '/robots.txt',
+    });
+  assert.equal(await readRobots(result(200), host), 'Disallow: /');
+  assert.equal(await readRobots(result(404), host), '');
+  await assert.rejects(readRobots(result(403), host), /ROBOTS_HTTP_403/);
+  await assert.rejects(readRobots(result(404, 'https://example.org'), host), /ROBOTS_REDIRECT/);
+  await assert.rejects(readRobots(result(200, 'http://' + host), host), /ROBOTS_REDIRECT/);
+});
 
 const source = {
   institutionId: 550,
@@ -53,6 +67,13 @@ test('rejects related news that is not an undergraduate admission opportunity', 
     'UEA abre vagas remanescentes para curso pré-vestibular 2026',
     'Vagas remanescentes no Dinter em Saúde 2026',
     'Cursos livres de idiomas abrem vagas remanescentes 2026',
+    'Vagas remanescentes do Auxílio Inclusão Digital',
+    'Vagas remanescentes do Programa Moradia Universitária',
+    'Vagas remanescentes em cursos regulares de língua inglesa',
+    'Programa de mobilidade acadêmica internacional',
+    'Vagas remanescentes de regime de trabalho',
+    'Seleção de projetos para vagas remanescentes',
+    'Vagas remanescentes para estagiários',
     'Vagas remanescentes em curso de idioma 2026',
     'Edital de vagas remanescentes para cursos técnicos 2026',
     'Convocação de aprovados em transferência externa 2026',

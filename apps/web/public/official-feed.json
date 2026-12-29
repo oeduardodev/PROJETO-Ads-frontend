@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T07:06:29.197Z",
+  "checkedAt": "2026-12-29T18:46:48.737Z",
   "sourceCount": 99,
   "items": [
     {
@@ -116,7 +116,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uesb.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "688:site",
       "discoveredAt": "2026-11-27T21:16:32.742Z"
     },
@@ -129,7 +129,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://www.uesb.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "688:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -740,7 +740,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.ifma.edu.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "600:site",
       "discoveredAt": "2026-12-28T19:01:12.784Z"
     },
@@ -753,7 +753,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://transferencia.uema.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "568:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1473,6 +1473,136 @@
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
     {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "abertas inscricoes gratuitas para o processo seletivo especial indigena psei",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/abertas-inscricoes-gratuitas-para-o-processo-seletivo-especial-indigena-psei/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "candidatos do processo seletivo especial fazem prova em todos os campi da ufopa",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/candidatos-do-processo-seletivo-especial-fazem-prova-em-todos-os-campi-da-ufopa/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "comecam inscricoes para o processo seletivo especial indigena da ufopa",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/comecam-inscricoes-para-o-processo-seletivo-especial-indigena-da-ufopa/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "forma para ufopa abre processo seletivo especial para administracao em oriximina e direito em almeirim e novo progresso",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/forma-para-ufopa-abre-processo-seletivo-especial-para-administracao-em-oriximina-e-direito-em-almeirim-e-novo-progresso/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "processo seletivo especial quilombola da ufopa oferta 138 vagas para 2027",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/processo-seletivo-especial-quilombola-da-ufopa-oferta-138-vagas-para-2027/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "ufopa abre inscricoes para o processo seletivo especial quilombola 2026",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-abre-inscricoes-para-o-processo-seletivo-especial-quilombola-2026/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "ufopa abre processo seletivo especial com 101 vagas exclusivas para candidatos quilombolas",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-abre-processo-seletivo-especial-com-101-vagas-exclusivas-para-candidatos-quilombolas/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "ufopa e incra abrem processo seletivo especial com 90 vagas para publico alvo do pronera",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-e-incra-abrem-processo-seletivo-especial-com-90-vagas-para-publico-alvo-do-pronera/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "ufopa fara entrevistas do processo seletivo especial indigena a partir desta quarta feira",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-fara-entrevistas-do-processo-seletivo-especial-indigena-a-partir-desta-quarta-feira/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
+      "institutionId": 15059,
+      "institution": "UFOPA",
+      "state": "PA",
+      "title": "ufopa realiza processo seletivo especial para o curso de letras libras",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-realiza-processo-seletivo-especial-para-o-curso-de-letras-libras/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://ufopa.edu.br/",
+      "checkedAt": "2026-12-29T18:44:26.511Z",
+      "sourceKey": "15059:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
+    },
+    {
       "institutionId": 569,
       "institution": "UFPA",
       "state": "PA",
@@ -1689,7 +1819,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1702,7 +1832,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-12-16T21:03:56.081Z"
     },
@@ -1715,7 +1845,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1728,7 +1858,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1741,7 +1871,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://comprov.ufcg.edu.br/graduacao.html",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "2564:selection",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1897,7 +2027,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://upe.br/",
-      "checkedAt": "2026-12-28T19:04:18.793Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "409:site",
       "discoveredAt": "2026-12-28T19:04:18.793Z"
     },
@@ -1910,7 +2040,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://upe.br/",
-      "checkedAt": "2026-12-28T19:04:18.793Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "409:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1923,7 +2053,7 @@
       "category": "Transferência",
       "pageKind": "edital",
       "sourceUrl": "https://uespi.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "756:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1936,7 +2066,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "edital",
       "sourceUrl": "https://uespi.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "756:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1949,7 +2079,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uespi.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "756:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1962,7 +2092,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://uespi.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "756:site",
       "discoveredAt": "2026-12-10T22:43:15.568Z"
     },
@@ -1975,7 +2105,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://uespi.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "756:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -1988,7 +2118,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uespi.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "756:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2001,7 +2131,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://uespi.br/",
-      "checkedAt": "2026-12-28T22:27:52.782Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "756:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -2685,40 +2815,27 @@
       "institutionId": 71,
       "institution": "UERN",
       "state": "RN",
-      "title": "Seleção para preenchimento de vagas remanescentes do Auxílio Inclusão Digital está aberta",
-      "url": "https://portal.uern.br/blog/selecao-para-preenchimento-de-vagas-remanescentes-do-auxilio-inclusao-digital-esta-aberta/",
+      "title": "inscricoes para processo simplificado de vagas remanescentes seguem ate 25 de julho",
+      "url": "https://portal.uern.br/blog/inscricoes-para-processo-simplificado-de-vagas-remanescentes-seguem-ate-25-de-julho/",
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uern.br/",
-      "checkedAt": "2026-12-27T22:15:58.110Z",
+      "checkedAt": "2026-12-29T18:46:48.737Z",
       "sourceKey": "71:site",
-      "discoveredAt": "2026-11-17T07:54:42.197Z"
+      "discoveredAt": "2026-12-29T18:44:26.511Z"
     },
     {
       "institutionId": 71,
       "institution": "UERN",
       "state": "RN",
-      "title": "Uern está com inscrições abertas para vagas remanescentes do Programa Moradia Universitária",
-      "url": "https://portal.uern.br/blog/uern-esta-com-inscricoes-abertas-para-vagas-remanescentes-do-programa-moradia-universitaria/",
+      "title": "neaduern divulga edital de inscricao para as vagas remanescentes da graduacao a distancia em letras",
+      "url": "https://portal.uern.br/blog/neaduern-divulga-edital-de-inscricao-para-as-vagas-remanescentes-da-graduacao-a-distancia-em-letras/",
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.uern.br/",
-      "checkedAt": "2026-12-27T22:15:58.110Z",
+      "checkedAt": "2026-12-29T18:46:48.737Z",
       "sourceKey": "71:site",
-      "discoveredAt": "2026-11-17T07:54:42.197Z"
-    },
-    {
-      "institutionId": 71,
-      "institution": "UERN",
-      "state": "RN",
-      "title": "Uern oferta vagas remanescentes em cursos regulares de língua inglesa",
-      "url": "https://portal.uern.br/blog/uern-oferta-vagas-remanescentes-em-cursos-regulares-de-lingua-inglesa/",
-      "category": "Processo Seletivo Especial",
-      "pageKind": "selection_page",
-      "sourceUrl": "https://portal.uern.br/",
-      "checkedAt": "2026-12-27T22:15:58.110Z",
-      "sourceKey": "71:site",
-      "discoveredAt": "2026-11-17T07:54:42.197Z"
+      "discoveredAt": "2026-12-29T18:44:26.511Z"
     },
     {
       "institutionId": 570,
@@ -3587,7 +3704,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://portal.unifesp.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "591:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3600,7 +3717,7 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "edital",
       "sourceUrl": "https://portal.unifesp.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "591:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3613,9 +3730,22 @@
       "category": "Processo Seletivo Especial",
       "pageKind": "selection_page",
       "sourceUrl": "https://portal.unifesp.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "591:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
+    },
+    {
+      "institutionId": 605,
+      "institution": "USCS",
+      "state": "SP",
+      "title": "Transferências curso de Medicina 2º semestre de 2026 – Vagas Remanescentes",
+      "url": "https://uscs.edu.br/transferencias-para-cursos-de-graduacao-exceto-medicina-confira-o-edital/",
+      "category": "Processo Seletivo Especial",
+      "pageKind": "selection_page",
+      "sourceUrl": "https://uscs.edu.br/",
+      "checkedAt": "2026-12-29T18:38:35.572Z",
+      "sourceKey": "605:site",
+      "discoveredAt": "2026-12-29T18:38:35.572Z"
     },
     {
       "institutionId": 55,
@@ -3717,7 +3847,7 @@
       "category": "Reopção",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufnt.edu.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "29118:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3730,7 +3860,7 @@
       "category": "Transferência",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufnt.edu.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "29118:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     },
@@ -3743,7 +3873,7 @@
       "category": "Ingresso de graduados",
       "pageKind": "selection_page",
       "sourceUrl": "https://ufnt.edu.br/",
-      "checkedAt": "2026-12-28T19:01:12.784Z",
+      "checkedAt": "2026-12-29T18:30:01.491Z",
       "sourceKey": "29118:site",
       "discoveredAt": "2026-11-17T15:31:38.055Z"
     }
@@ -3783,9 +3913,9 @@
       "acronym": "IFPB",
       "state": "PB",
       "url": "https://estudante.ifpb.edu.br/editais/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
         "html"
@@ -3821,18 +3951,20 @@
       "institutionId": 15059,
       "acronym": "UFOPA",
       "state": "PA",
-      "url": "https://www.ufopa.edu.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T06:31:54.889Z",
-      "error": "ROBOTS_UNAVAILABLE",
-      "method": "wordpress",
+      "url": "https://ufopa.edu.br/",
+      "lastAttempt": "2026-12-29T18:44:26.511Z",
+      "lastSuccess": "2026-12-29T18:44:26.511Z",
+      "error": null,
+      "method": "sitemap",
       "attempted": [
         "wordpress",
-        "rss"
+        "rss",
+        "sitemap"
       ],
-      "candidateCount": 40,
-      "resultCount": 0,
-      "aiStatus": "no_candidates"
+      "candidateCount": 5313,
+      "resultCount": 10,
+      "aiStatus": "no_key",
+      "fingerprint": "75695f6da4069f0b875c7f299e4b09a4c829235b41a2b876e6488b0dfde55727"
     },
     {
       "key": "15497:site",
@@ -3864,12 +3996,13 @@
       "acronym": "IFAC",
       "state": "AC",
       "url": "https://portal.ifac.edu.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
-        "rss"
+        "rss",
+        "html"
       ],
       "candidateCount": 7,
       "resultCount": 0,
@@ -3882,9 +4015,9 @@
       "acronym": "FATEC SCS",
       "state": "SP",
       "url": "https://fatecsaocaetano.cps.sp.gov.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
+      "lastAttempt": "2026-12-29T18:38:35.572Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "error": "ROBOTS_HTTP_403",
       "method": "wordpress",
       "attempted": [
         "wordpress",
@@ -3983,13 +4116,15 @@
       "acronym": "UNIVESP",
       "state": "SP",
       "url": "https://univesp.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
         "wordpress",
-        "rss"
+        "rss",
+        "sitemap",
+        "html"
       ],
       "candidateCount": 139,
       "resultCount": 0,
@@ -4100,16 +4235,16 @@
       "acronym": "UFCG",
       "state": "PB",
       "url": "https://comprov.ufcg.edu.br/graduacao.html",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T22:27:52.782Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
         "html"
       ],
       "candidateCount": 48,
       "resultCount": 5,
-      "aiStatus": "quota_fallback",
+      "aiStatus": "no_key",
       "fingerprint": "e3900c66658cd34fb5c165b3f1f80d0a75bae496e61831a15d2eaa3f223f40f6"
     },
     {
@@ -4118,12 +4253,13 @@
       "acronym": "UnDF",
       "state": "DF",
       "url": "https://universidade.df.gov.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:04:18.793Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
-        "sitemap"
+        "sitemap",
+        "html"
       ],
       "candidateCount": 299,
       "resultCount": 0,
@@ -4163,13 +4299,12 @@
       "acronym": "UFNT",
       "state": "TO",
       "url": "https://ufnt.edu.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss"
+        "wordpress"
       ],
       "candidateCount": 28,
       "resultCount": 3,
@@ -4410,9 +4545,9 @@
       "acronym": "FATECGA",
       "state": "SP",
       "url": "https://fatecgarca.cps.sp.gov.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
+      "lastAttempt": "2026-12-29T18:38:35.572Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "error": "ROBOTS_HTTP_403",
       "method": "wordpress",
       "attempted": [
         "wordpress",
@@ -4428,13 +4563,12 @@
       "acronym": "UPE",
       "state": "PE",
       "url": "https://upe.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:04:18.793Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss"
+        "wordpress"
       ],
       "candidateCount": 17,
       "resultCount": 2,
@@ -4563,9 +4697,9 @@
       "acronym": "FATECPG",
       "state": "SP",
       "url": "https://fatecpg.cps.sp.gov.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
+      "lastAttempt": "2026-12-29T18:38:35.572Z",
       "lastSuccess": "2026-12-13T21:35:35.872Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "error": "ROBOTS_HTTP_403",
       "method": "wordpress",
       "attempted": [
         "wordpress",
@@ -4679,9 +4813,9 @@
       "acronym": "UEPB",
       "state": "PB",
       "url": "https://uepb.edu.br/prograd/processos-seletivos/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
+      "lastAttempt": "2026-12-29T18:38:35.572Z",
       "lastSuccess": "2026-12-28T06:31:54.889Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "error": "ROBOTS_HTTP_403",
       "method": "html",
       "attempted": [
         "html"
@@ -4696,9 +4830,9 @@
       "acronym": "UEPB",
       "state": "PB",
       "url": "https://uepb.edu.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
+      "lastAttempt": "2026-12-29T18:38:35.572Z",
       "lastSuccess": "2026-12-28T06:31:54.889Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "error": "ROBOTS_HTTP_403",
       "method": "wordpress",
       "attempted": [
         "wordpress",
@@ -4714,9 +4848,9 @@
       "acronym": "UEMA",
       "state": "MA",
       "url": "https://transferencia.uema.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
         "html"
@@ -4732,12 +4866,13 @@
       "acronym": "UEMA",
       "state": "MA",
       "url": "https://www.uema.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
-        "sitemap"
+        "sitemap",
+        "html"
       ],
       "candidateCount": 71,
       "resultCount": 0,
@@ -4936,9 +5071,9 @@
       "acronym": "UFMG",
       "state": "MG",
       "url": "https://www.ufmg.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
+      "lastAttempt": "2026-12-29T18:38:35.572Z",
       "lastSuccess": "2026-12-28T06:31:54.889Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "error": "ROBOTS_HTTP_403",
       "method": "wordpress",
       "attempted": [
         "wordpress",
@@ -5267,12 +5402,13 @@
       "acronym": "UFRA",
       "state": "PA",
       "url": "https://novo.ufra.edu.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:04:18.793Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "sitemap",
       "attempted": [
-        "sitemap"
+        "sitemap",
+        "html"
       ],
       "candidateCount": 5,
       "resultCount": 0,
@@ -5285,9 +5421,9 @@
       "acronym": "UNIFESP",
       "state": "SP",
       "url": "https://portal.unifesp.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "sitemap",
       "attempted": [
         "sitemap"
@@ -5303,13 +5439,14 @@
       "acronym": "CEFET/MG",
       "state": "MG",
       "url": "https://www.cefetmg.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:04:18.793Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
         "wordpress",
-        "rss"
+        "rss",
+        "html"
       ],
       "candidateCount": 74,
       "resultCount": 0,
@@ -5411,13 +5548,12 @@
       "acronym": "IFMA",
       "state": "MA",
       "url": "https://portal.ifma.edu.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss"
+        "wordpress"
       ],
       "candidateCount": 40,
       "resultCount": 1,
@@ -5429,18 +5565,18 @@
       "institutionId": 605,
       "acronym": "USCS",
       "state": "SP",
-      "url": "https://www.uscs.edu.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T06:31:54.889Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "url": "https://uscs.edu.br/",
+      "lastAttempt": "2026-12-29T18:38:35.572Z",
+      "lastSuccess": "2026-12-29T18:38:35.572Z",
+      "error": null,
       "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss"
+        "wordpress"
       ],
       "candidateCount": 23,
-      "resultCount": 0,
-      "aiStatus": "no_candidates"
+      "resultCount": 1,
+      "aiStatus": "no_key",
+      "fingerprint": "82c14ce79c49f4ed5e02d0814502692682f3b9fadcaca92dca660020e26ec097"
     },
     {
       "key": "634:site",
@@ -5488,14 +5624,15 @@
       "acronym": "UEFS",
       "state": "BA",
       "url": "https://www.uefs.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
-        "sitemap"
+        "sitemap",
+        "html"
       ],
-      "candidateCount": 96,
+      "candidateCount": 94,
       "resultCount": 0,
       "aiStatus": "no_candidates",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
@@ -5506,13 +5643,12 @@
       "acronym": "UESB",
       "state": "BA",
       "url": "https://www.uesb.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T22:27:52.782Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss"
+        "wordpress"
       ],
       "candidateCount": 36,
       "resultCount": 2,
@@ -5562,14 +5698,15 @@
       "acronym": "UNIR",
       "state": "RO",
       "url": "https://www.unir.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T19:01:12.784Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "html",
       "attempted": [
-        "rss"
+        "rss",
+        "html"
       ],
-      "candidateCount": 84,
+      "candidateCount": 83,
       "resultCount": 0,
       "aiStatus": "no_candidates",
       "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
@@ -5580,19 +5717,19 @@
       "acronym": "UERN",
       "state": "RN",
       "url": "https://portal.uern.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T22:27:52.782Z",
-      "error": "ROBOTS_UNAVAILABLE",
-      "method": "wordpress",
+      "lastAttempt": "2026-12-29T18:46:48.737Z",
+      "lastSuccess": "2026-12-29T18:46:48.737Z",
+      "error": null,
+      "method": "sitemap",
       "attempted": [
         "wordpress",
-        "rss"
+        "rss",
+        "sitemap"
       ],
-      "candidateCount": 40,
-      "resultCount": 0,
-      "aiStatus": "confirmed",
-      "fingerprint": "9a8bc4959932edb041784c5ac3af0ad805e8654e59feed475d67644e9c33d687",
-      "selectedUrls": []
+      "candidateCount": 8016,
+      "resultCount": 2,
+      "aiStatus": "no_key",
+      "fingerprint": "7cc873a25026e883124646f2624ab0ea0a6f12e2be0af0ce0e111984e0a20275"
     },
     {
       "key": "730:site",
@@ -5645,13 +5782,12 @@
       "acronym": "UESPI",
       "state": "PI",
       "url": "https://uespi.br/",
-      "lastAttempt": "2026-12-29T07:06:29.197Z",
-      "lastSuccess": "2026-12-28T22:27:52.782Z",
-      "error": "ROBOTS_UNAVAILABLE",
+      "lastAttempt": "2026-12-29T18:30:01.491Z",
+      "lastSuccess": "2026-12-29T18:30:01.491Z",
+      "error": null,
       "method": "wordpress",
       "attempted": [
-        "wordpress",
-        "rss"
+        "wordpress"
       ],
       "candidateCount": 34,
       "resultCount": 7,

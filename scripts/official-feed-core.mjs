@@ -23,6 +23,16 @@ export async function fetchWithBackoff(
   throw new Error('UNREACHABLE_RETRY_STATE');
 }
 
+export async function readRobots(response, host) {
+  if (new URL(response.url).origin !== `https://${host}`) throw new Error('ROBOTS_REDIRECT');
+  if (response.status === 404) return '';
+  if (!response.ok) throw new Error(`ROBOTS_HTTP_${response.status}`);
+  if (Number(response.headers.get('content-length')) > 100_000) throw new Error('ROBOTS_TOO_LARGE');
+  const body = await response.text();
+  if (Buffer.byteLength(body) > 100_000) throw new Error('ROBOTS_TOO_LARGE');
+  return body;
+}
+
 export function robotsAllowsPath(content, path, userAgent = 'AlemDoSiSU-OfficialFeed/1.0') {
   const groups = [];
   let agents = [];
@@ -139,6 +149,8 @@ export function classifyCandidate(title, url, currentYear = new Date().getFullYe
       headline,
     ) ||
     /servidor|docente|professor|concurso publico/u.test(headline) ||
+    /auxilio inclusao digital|moradia universitaria|cursos? regular(?:es)? de lingua|programa de mobilidade academica|edital para mobilidade academica|\bppge\b/u.test(headline) ||
+    /regime de trabalho|complexo cultural|alunos do senac|selecao de projetos|residenca medica|estagiari|alunos da licenciatura para vagas remanescentes e cadastro de reserva/u.test(headline) ||
     /pos graduacao|mestrado|doutorado|especializacao|residencia|dinter|pre vestibular|preparatorio|cursos livres|idiomas?|creche|bolsa|bolsist|estagio|assistencia estudantil|proeja|cursos? tecnic|ensino medio|pet saude|peti/u.test(
       text,
     ) ||

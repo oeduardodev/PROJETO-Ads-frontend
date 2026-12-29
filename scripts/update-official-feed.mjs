@@ -6,11 +6,13 @@ import { randomUUID, createHash } from 'node:crypto';
 import { classifyBatch } from './feed-classifier.mjs';
 import {
   CATEGORIES,
+  classifyCandidate,
   fetchWithBackoff,
   officialUrl,
   parseHtmlCandidates,
   parseRssCandidates,
   parseSitemapCandidates,
+  readRobots,
   robotsAllowsPath,
   validatedItems,
 } from './official-feed-core.mjs';
@@ -105,6 +107,12 @@ const selectionPortals = [
     'Transferência externa para cursos de graduação',
   ],
 ];
+// Verified permanent redirects. Keep exact host matching for every collected URL.
+const canonicalSites = new Map([
+  [441, 'https://unc.br/'],
+  [605, 'https://uscs.edu.br/'],
+  [15059, 'https://ufopa.edu.br/'],
+]);
 const sources = [
   ...audit.institutions
     .filter(
@@ -115,7 +123,7 @@ const sources = [
       institutionId: item.id,
       acronym: item.acronym,
       state: item.state,
-      url: item.id === 441 ? 'https://unc.br/' : new URL(item.website).origin + '/',
+      url: canonicalSites.get(item.id) ?? new URL(item.website).origin + '/',
       wordpress: item.wordpressSearchApi,
       rss: item.rssFeed,
       sitemap: item.sitemap,
@@ -207,19 +215,15 @@ async function robotsAllows(url, source) {
               headers: { 'user-agent': 'AlemDoSiSU-OfficialFeed/1.0' },
             }),
           );
-          if (response.status === 404) return '';
-          if (!response.ok || new URL(response.url).hostname !== host) return null;
-          if (Number(response.headers.get('content-length')) > 100_000) return null;
-          const body = await response.text();
-          return body.length <= 100_000 ? body : null;
-        } catch {
-          return null;
+          return await readRobots(response, host);
+        } catch (error) {
+          if (error instanceof Error && error.message.startsWith('ROBOTS_')) throw error;
+          throw new Error('ROBOTS_UNAVAILABLE', { cause: error });
         }
       })(),
     );
   }
   const content = await robotsCache.get(host);
-  if (content === null) throw new Error('ROBOTS_UNAVAILABLE');
   if (!content) return true;
   const target = new URL(url);
   return robotsAllowsPath(content, target.pathname + target.search);
@@ -410,7 +414,10 @@ async function collect(source, previousItems, previousStatus, now) {
       if (validatedItems(raw, source, now).length) break;
     } catch (error) {
       lastError = error instanceof Error ? error.message.slice(0, 80) : 'FETCH_ERROR';
-      if (['HTTP_401', 'HTTP_403', 'HTTP_429', 'ROBOTS_UNAVAILABLE'].includes(lastError)) break;
+      if (
+        ['HTTP_401', 'HTTP_403', 'HTTP_429'].includes(lastError) ||
+        (lastError.startsWith('ROBOTS_') && lastError !== 'ROBOTS_DISALLOW')
+      ) break;
     }
   }
   if (!method) {
@@ -444,7 +451,11 @@ async function collect(source, previousItems, previousStatus, now) {
       : await classifyWithGemini(source, deterministic);
   const items = ai.status === 'confirmed' ? ai.items : deterministic;
   return {
-    items: items.length ? items : previousItems,
+    // Only reuse earlier results after a successful empty scan if still relevant.
+    // A confirmed empty AI selection must not bring rejected links back.
+    items: items.length || ai.status === 'confirmed'
+      ? items
+      : previousItems.filter((item) => classifyCandidate(item.title, item.url)),
     status: {
       key: source.key,
       institutionId: source.institutionId,
