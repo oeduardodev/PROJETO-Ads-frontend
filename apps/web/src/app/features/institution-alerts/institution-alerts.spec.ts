@@ -1,16 +1,20 @@
 import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting, HttpTestingController } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
+import { NavigationEnd, Router } from '@angular/router';
+import { Subject } from 'rxjs';
 import { describe, it, expect } from 'vitest';
 import { PUBLIC_ENVIRONMENT } from '../../core/public-environment';
 import { InstitutionAlerts } from './institution-alerts';
 
 describe('institution alerts', () => {
   async function setup(email: boolean) {
+    const events = new Subject<NavigationEnd>();
     TestBed.configureTestingModule({
       providers: [
         provideHttpClient(),
         provideHttpClientTesting(),
+        { provide: Router, useValue: { events } },
         { provide: PUBLIC_ENVIRONMENT, useValue: { apiBaseUrl: '' } },
       ],
     });
@@ -27,16 +31,16 @@ describe('institution alerts', () => {
     });
     await fixture.whenStable();
     fixture.detectChanges();
-    return { fixture, component: fixture.componentInstance, http };
+    return { fixture, component: fixture.componentInstance, http, events };
   }
   it('updates the email action when a different link opens in the same tab', async () => {
-    const { component, http } = await setup(false);
+    const { component, http, events } = await setup(false);
     for (const [fragment, action] of [
       ['confirmar', 'confirm'],
       ['cancelar', 'unsubscribe'],
     ]) {
       history.replaceState(null, '', '#' + fragment + '=example');
-      window.dispatchEvent(new Event('hashchange'));
+      events.next(new NavigationEnd(2, location.href, location.href));
       expect(component.action()).toBe(action);
       expect(location.hash).toBe('');
     }

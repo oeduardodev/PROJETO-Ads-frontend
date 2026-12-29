@@ -1,5 +1,7 @@
 import { Component, computed, inject, signal, type OnInit } from '@angular/core';
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { NavigationEnd, Router } from '@angular/router';
 import { firstValueFrom } from 'rxjs';
 import { PUBLIC_ENVIRONMENT } from '../../core/public-environment';
 
@@ -19,7 +21,6 @@ function normalize(s: string) {
 
 @Component({
   selector: 'app-institution-alerts',
-  host: { '(window:hashchange)': 'readEmailAction()' },
   templateUrl: './institution-alerts.html',
   styleUrl: './institution-alerts.css',
 })
@@ -62,7 +63,16 @@ export class InstitutionAlerts implements OnInit {
     return firstValueFrom(this.http.post<T>(this.base + '/' + path, body, { timeout: 16000 }));
   }
 
-  readEmailAction() {
+  constructor() {
+    // Wait for Angular to finish writing the new URL before removing the one-time link.
+    inject(Router)
+      .events.pipe(takeUntilDestroyed())
+      .subscribe((event) => {
+        if (event instanceof NavigationEnd) this.readEmailAction();
+      });
+  }
+
+  private readEmailAction() {
     const params = new URLSearchParams(location.hash.slice(1));
     if (params.has('confirmar') || params.has('cancelar')) {
       this.message.set('');
