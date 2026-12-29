@@ -16,7 +16,7 @@ export class AdminSourceApiService {
     return `${this.environment.apiBaseUrl.replace(/\/$/u, '')}/api/v1/admin/sources`;
   }
 
-  async catalogStatus(): Promise<Map<string, boolean> | null> {
+  async catalogStatus(): Promise<Map<string, string | null> | null> {
     const base = this.environment.apiBaseUrl.replace(/\/$/u, '');
     try {
       const result = await firstValueFrom(
@@ -25,8 +25,10 @@ export class AdminSourceApiService {
           { timeout: 5000 },
         ),
       );
-      const status = new Map<string, boolean>();
-      for (const row of result.sources ?? []) if (row.url) status.set(row.url, !row.error);
+      const status = new Map<string, string | null>();
+      for (const row of result.sources ?? []) {
+        if (row.url) status.set(row.url, typeof row.error === 'string' ? row.error : null);
+      }
       return status.size ? status : null;
     } catch {
       return null;

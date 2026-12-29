@@ -251,8 +251,8 @@
     <section class="official-catalog__section" aria-labelledby="source-health-title">
       <h2 id="source-health-title">Estado das fontes</h2>
       <p>
-        {{ sourceStatuses().length }} fontes consultadas; {{ sourceErrorCount() }} com falha na
-        última tentativa. Os links já encontrados continuam disponíveis durante falhas temporárias.
+        {{ sourceStatuses().length }} fontes consultadas, {{ sourceErrorCount() }} com falha na
+        última tentativa. Confira os prazos dos links anteriores no portal da instituição.
       </p>
       <details class="official-source-status">
         <summary>Ver diagnóstico por instituição</summary>
@@ -261,7 +261,12 @@
             <li>
               <strong>{{ source.acronym }} / {{ source.state }}</strong>
               @if (source.error) {
-                <span>Falha: {{ source.error }}</span>
+                <span>{{ sourceFailure(source.error) }}</span>
+                @if (manualUrl(source); as url) {
+                  <a [href]="url" target="_blank" rel="noopener noreferrer"
+                    >Consultar {{ source.acronym }} no portal oficial ↗</a
+                  >
+                }
               } @else {
                 <span>Consulta concluída via {{ source.method || 'fonte oficial' }}</span>
               }

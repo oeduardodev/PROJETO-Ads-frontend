@@ -195,7 +195,10 @@
                   <span class="source-inline-error">{{ source.warning }}</span>
                 }
                 <span class="source-card__url">{{ source.url }}</span>
-                <span class="source-card__meta">{{ source.kind }} · {{ source.status }}</span>
+                <span class="source-card__meta"
+                  >{{ source.kind }} ·
+                  {{ source.status === 'PAUSED' ? 'Pausada' : source.status }}</span
+                >
                 <span class="source-card__meta"
                   >Última coleta: {{ date(source.lastCheckedAt) }}</span
                 >

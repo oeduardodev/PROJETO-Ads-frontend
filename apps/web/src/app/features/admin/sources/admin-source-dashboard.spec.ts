@@ -133,8 +133,8 @@ describe('admin source dashboard', () => {
     api.list.mockResolvedValue([ready, failed, older]);
     api.catalogStatus.mockResolvedValue(
       new Map([
-        [ready.url, true],
-        [failed.url, false],
+        [ready.url, null],
+        [failed.url, 'HTTP_503'],
       ]),
     );
     await component.load();
@@ -143,6 +143,24 @@ describe('admin source dashboard', () => {
     expect(component.flagged().map((r) => r.id)).toEqual(['failed', 'older']);
     component.unmarkFlagged();
     expect(component.selection().map((r) => r.id)).toEqual([ready.id]);
+  });
+
+  it('keeps paused and denied sources out of batches until the portal recovers', async () => {
+    const { fixture, api } = await setup();
+    const component = fixture.componentInstance;
+    const draft = { ...source, status: 'DRAFT', canAuthorize: true };
+    const paused = { ...draft, id: 'old', url: draft.url + '/old', status: 'PAUSED' };
+    api.list.mockResolvedValue([draft, paused]);
+    api.catalogStatus.mockResolvedValue(new Map([[draft.url, 'ROBOTS_HTTP_403']]));
+    await component.load();
+    component.markAll(true);
+    expect(component.selection()).toHaveLength(0);
+    expect(component.sources()[0].warning).toContain('HTTP 403');
+    expect(component.sources()[1].warning).toBeUndefined();
+    api.catalogStatus.mockResolvedValue(new Map([[draft.url, null]]));
+    await component.load();
+    component.markAll(true);
+    expect(component.selection().map((row) => row.id)).toEqual([source.id]);
   });
 
   it('cancels a batch without sending or keeping a confirmation', async () => {

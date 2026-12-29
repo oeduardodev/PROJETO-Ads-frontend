@@ -4,6 +4,7 @@ import { DatePipe } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
 import type { Subscription } from 'rxjs';
 import { PUBLIC_ENVIRONMENT } from '../../core/public-environment';
+import { sourceFailure } from '../../core/source-access';
 import {
   OFFICIAL_INSTITUTIONS,
   OFFICIAL_LISTINGS,
@@ -112,6 +113,19 @@ function isOfficialListing(value: unknown): value is OfficialListing {
   styleUrl: './official-catalog.css',
 })
 export class OfficialCatalog implements OnInit, OnDestroy {
+  readonly sourceFailure = sourceFailure;
+
+  manualUrl(source: FeedSourceStatus): string | null {
+    const institution = OFFICIAL_INSTITUTIONS.find(
+      (row) =>
+        row.acronym === source.acronym &&
+        row.state === source.state &&
+        (source.key === `${row.id}:site` || source.key === `${row.id}:selection`),
+    );
+    if (!institution) return null;
+    return source.key.endsWith(':selection') ? institution.selectionsUrl : institution.websiteUrl;
+  }
+
   readonly institutionsView: boolean;
   readonly query = signal('');
   readonly typedQuery = signal('');

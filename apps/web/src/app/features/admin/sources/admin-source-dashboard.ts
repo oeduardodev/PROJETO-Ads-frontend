@@ -1,6 +1,7 @@
 import { HttpErrorResponse } from '@angular/common/http';
 import { Component, computed, inject, signal, type OnInit } from '@angular/core';
 import { Router } from '@angular/router';
+import { needsManualCheck, sourceFailure } from '../../../core/source-access';
 import { AdminSessionService } from '../admin-session.service';
 import { AdminAuthenticationRequiredError } from '../reviews/admin-review-api.service';
 import { AdminSourceApiService } from './admin-source-api.service';
@@ -68,15 +69,17 @@ export class AdminSourceDashboard implements OnInit {
       const status = await statusRequest;
       this.catalogUnavailable.set(!status);
       const rows = [...pages.values()]
-        .map((row) => ({
-          ...row,
-          warning:
-            !status || status.get(row.url)
-              ? undefined
-              : status.has(row.url)
-                ? 'Falha na última coleta'
-                : 'Fora do catálogo atual',
-        }))
+        .map((row) => {
+          const error = status?.get(row.url);
+          const manual = needsManualCheck(error);
+          const paused = row.status === 'PAUSED';
+          const warning = error
+            ? sourceFailure(error) + (manual ? ' Consulte o portal manualmente.' : '')
+            : status && !status.has(row.url) && !paused
+              ? 'Fora do catálogo atual'
+              : undefined;
+          return { ...row, canAuthorize: row.canAuthorize && !paused && !manual, warning };
+        })
         .sort((a, b) => Number(Boolean(b.warning)) - Number(Boolean(a.warning)));
       this.sources.set(rows);
       const id = rows.find((row) => row.id === this.selectedId())?.id ?? rows[0]?.id ?? null;

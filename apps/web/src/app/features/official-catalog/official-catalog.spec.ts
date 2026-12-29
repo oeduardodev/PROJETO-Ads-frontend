@@ -87,10 +87,11 @@ describe('first-version official catalog', () => {
       checkedAt: '2026-11-16T00:00:00.000Z',
       sources: [
         {
-          key: '123:site',
-          acronym: 'UECE',
-          state: 'CE',
-          error: 'HTTP_503',
+          key: '4021:site',
+          acronym: 'FATECGA',
+          state: 'SP',
+          url: 'https://example.test/untrusted/',
+          error: 'ROBOTS_HTTP_403',
           lastSuccess: '2026-11-15T00:00:00.000Z',
         },
       ],
@@ -138,6 +139,10 @@ describe('first-version official catalog', () => {
     expect(fixture.nativeElement.textContent).not.toContain('Link externo indevido');
     expect(fixture.componentInstance.sourceErrorCount()).toBe(1);
     expect(fixture.nativeElement.textContent).toContain('1 com falha');
+    expect(fixture.nativeElement.textContent).toContain('HTTP 403');
+    expect(fixture.nativeElement.querySelector('.official-source-status a').href).toBe(
+      'https://fatecgarca.cps.sp.gov.br/',
+    );
     http.verify();
   });
   it('keeps the static feed when the API is unavailable', () => {
