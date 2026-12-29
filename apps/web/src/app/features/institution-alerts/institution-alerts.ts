@@ -19,6 +19,7 @@ function normalize(s: string) {
 
 @Component({
   selector: 'app-institution-alerts',
+  host: { '(window:hashchange)': 'readEmailAction()' },
   templateUrl: './institution-alerts.html',
   styleUrl: './institution-alerts.css',
 })
@@ -61,17 +62,24 @@ export class InstitutionAlerts implements OnInit {
     return firstValueFrom(this.http.post<T>(this.base + '/' + path, body, { timeout: 16000 }));
   }
 
-  async ngOnInit() {
+  readEmailAction() {
     const params = new URLSearchParams(location.hash.slice(1));
     if (params.has('confirmar') || params.has('cancelar')) {
+      this.message.set('');
+      this.options.set(null);
       this.action.set(params.has('confirmar') ? 'confirm' : 'unsubscribe');
       this.token = params.get('confirmar') ?? params.get('cancelar') ?? '';
       history.replaceState(history.state, '', location.pathname);
       this.loading.set(false);
-      return;
     }
+  }
+
+  async ngOnInit() {
+    this.readEmailAction();
+    if (this.action()) return;
     try {
       const data = await firstValueFrom(this.http.get<Options>(this.base, { timeout: 15000 }));
+      if (this.action()) return;
       this.options.set(data);
       if (this.supported) {
         const sub = await (

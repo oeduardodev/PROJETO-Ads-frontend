@@ -29,6 +29,19 @@ describe('institution alerts', () => {
     fixture.detectChanges();
     return { fixture, component: fixture.componentInstance, http };
   }
+  it('updates the email action when a different link opens in the same tab', async () => {
+    const { component, http } = await setup(false);
+    for (const [fragment, action] of [
+      ['confirmar', 'confirm'],
+      ['cancelar', 'unsubscribe'],
+    ]) {
+      history.replaceState(null, '', '#' + fragment + '=example');
+      window.dispatchEvent(new Event('hashchange'));
+      expect(component.action()).toBe(action);
+      expect(location.hash).toBe('');
+    }
+    http.verify();
+  });
   it('starts empty and keeps selected institutions when filtering or removing another', async () => {
     const { component, http, fixture } = await setup(true);
     expect(component.selected()).toEqual([]);
