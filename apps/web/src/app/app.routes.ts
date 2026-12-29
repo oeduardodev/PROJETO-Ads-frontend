@@ -3,6 +3,16 @@ import { adminGuard } from './features/admin/admin.guard';
 
 export const routes: Routes = [
   {
+    path: 'alertas',
+    loadComponent: () =>
+      import('./features/institution-alerts/institution-alerts').then((m) => m.InstitutionAlerts),
+    title: 'Alertas por instituição — Além do SiSU',
+    data: {
+      description: 'Escolha quais instituições acompanhar e como receber novos editais.',
+      indexable: false,
+    },
+  },
+  {
     path: 'admin/login',
     loadComponent: () => import('./features/admin/admin-login').then((module) => module.AdminLogin),
     title: 'Acesso à curadoria — Além do SiSU',

@@ -1,0 +1,155 @@
+main {
+  width: min(72rem, 100% - 2rem);
+  margin: 2rem auto 5rem;
+}
+a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+h1 {
+  font-size: clamp(2.75rem, 6vw, 5rem);
+  margin: 1rem 0;
+}
+header p {
+  max-width: 48rem;
+  font-size: 1.12rem;
+}
+p {
+  line-height: 1.5;
+  margin: 0.65rem 0;
+  overflow-wrap: anywhere;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+section {
+  background: white;
+  border: 3px solid var(--color-ink);
+  padding: clamp(0.9rem, 2.5vw, 1.65rem);
+  box-shadow: var(--shadow-hard);
+  min-width: 0;
+}
+h2 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  margin: 0 0 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+h2 span {
+  font-size: 1.25rem;
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  flex-shrink: 0;
+  border: 2px solid;
+  border-radius: 50%;
+  background: var(--color-lime);
+}
+label,
+button,
+strong {
+  font-weight: 800;
+}
+input:not([type='checkbox']) {
+  display: block;
+  border: 2px solid;
+  width: 100%;
+  padding: 0.65rem;
+  margin: 0.5rem 0;
+}
+.list {
+  max-height: 23rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0.25rem;
+}
+.row {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  padding: 0.7rem 0.3rem;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+}
+.row:has(:checked) {
+  background: #efffc0;
+}
+.row span {
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.row strong {
+  display: block;
+  font-size: 1.05rem;
+  margin-bottom: 0.15rem;
+}
+input[type='checkbox'] {
+  width: 1.2rem;
+  height: 1.2rem;
+  flex-shrink: 0;
+  accent-color: var(--color-ink);
+}
+.chips {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+article {
+  border-top: 2px solid;
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+h3 {
+  font-size: 1.3rem;
+}
+button {
+  padding: 0.65rem 0.9rem;
+  background: var(--color-lime);
+  border: 2px solid;
+  cursor: pointer;
+  margin: 0.65rem 0.6rem 0 0;
+}
+button:disabled {
+  background: #eee;
+  color: #555;
+  cursor: not-allowed;
+}
+button:hover:enabled {
+  box-shadow: 3px 3px 0;
+}
+.secondary {
+  background: white;
+}
+.chip {
+  margin: 0;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.9rem;
+}
+[role='status'] {
+  font-weight: 700;
+}
+@media (max-width: 48rem) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .list {
+    max-height: 15rem;
+  }
+}

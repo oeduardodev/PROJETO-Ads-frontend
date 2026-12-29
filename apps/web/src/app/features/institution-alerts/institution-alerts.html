@@ -1,0 +1,148 @@
+<main id="conteudo">
+  <header>
+    <a href="/oportunidades">← Explorar seleções</a>
+    <h1>Meus alertas</h1>
+    @if (options()) {
+      <p>
+        Acompanhe as instituições que interessam a você. Receba um aviso por canal quando
+        publicarmos um novo edital revisado. Correções e atualizações da base não geram avisos.
+      </p>
+    }
+  </header>
+  @if (loading()) {
+    <p role="status">Carregando preferências…</p>
+  }
+  @if (message()) {
+    <p class="notice" role="status">{{ message() }}</p>
+  }
+  @if (action(); as mode) {
+    <section>
+      <h2>{{ mode === 'confirm' ? 'Confirmar seleção' : 'Cancelar e-mails' }}</h2>
+      <p>
+        {{
+          mode === 'confirm'
+            ? 'A lista indicada no e-mail vai substituir a seleção anterior deste endereço.'
+            : 'Você deixará de receber todos os avisos por e-mail. As notificações do navegador serão mantidas.'
+        }}
+      </p>
+      <button type="button" [disabled]="busy()" (click)="confirm()">
+        {{ mode === 'confirm' ? 'Confirmar alertas por e-mail' : 'Cancelar alertas por e-mail' }}
+      </button>
+    </section>
+  } @else if (options(); as config) {
+    <div class="layout">
+      <section>
+        <h2><span>1</span> Instituições</h2>
+        <label for="school">Buscar por nome ou sigla</label>
+        <input
+          id="school"
+          type="search"
+          placeholder="Ex. UFRJ"
+          [value]="search()"
+          (input)="search.set($any($event.target).value)"
+        />
+        <div class="list" role="group" aria-label="Instituições que quero acompanhar">
+          @for (item of filtered(); track item.id) {
+            <label class="row">
+              <input
+                type="checkbox"
+                [checked]="selected().includes(item.id)"
+                [disabled]="busy() || loading()"
+                (change)="toggle(item.id)"
+              />
+              <span
+                ><strong>{{ item.acronym }}</strong
+                >{{ item.name }}</span
+              >
+            </label>
+          } @empty {
+            <p>Nenhuma instituição encontrada.</p>
+          }
+        </div>
+      </section>
+      <section>
+        <h2><span>2</span> Como receber</h2>
+        <p aria-live="polite">
+          {{
+            chosen().length
+              ? 'Instituições selecionadas (' + chosen().length + ')'
+              : 'Escolha pelo menos uma instituição para ativar um canal.'
+          }}
+        </p>
+        <div class="chips">
+          @for (item of chosen(); track item.id) {
+            <button
+              type="button"
+              class="chip"
+              [disabled]="busy()"
+              (click)="toggle(item.id)"
+              [attr.aria-label]="'Remover ' + item.acronym"
+            >
+              {{ item.acronym }} ×
+            </button>
+          }
+        </div>
+        <article>
+          <h3>Neste navegador</h3>
+          @if (following()) {
+            <p>Você acompanha {{ following() }}.</p>
+          }
+          @if (!supported || !config.pushKey) {
+            <p>As notificações estão indisponíveis neste navegador no momento.</p>
+          } @else {
+            <button
+              type="button"
+              [disabled]="loading() || busy() || !chosen().length"
+              (click)="push()"
+            >
+              {{ active().length ? 'Atualizar instituições' : 'Ativar notificações' }}
+            </button>
+          }
+          @if (active().length) {
+            <button class="secondary" type="button" [disabled]="busy()" (click)="push(true)">
+              Desativar neste navegador
+            </button>
+          }
+          @if (pushMessage()) {
+            <p role="status">{{ pushMessage() }}</p>
+          }
+        </article>
+        <article>
+          <h3>Por e-mail</h3>
+          @if (config.email) {
+            <p>
+              Confirme pelo link recebido. Cada confirmação substitui a seleção anterior desse
+              e-mail. Você pode cancelar em qualquer aviso.
+            </p>
+            <form (submit)="$event.preventDefault(); email()">
+              <label for="email-alert">Seu e-mail</label>
+              <input
+                id="email-alert"
+                type="email"
+                required
+                maxlength="254"
+                autocomplete="email"
+                [disabled]="busy() || !chosen().length"
+                [value]="address()"
+                (input)="address.set($any($event.target).value)"
+              />
+              <button
+                type="submit"
+                [disabled]="loading() || busy() || !chosen().length || !address().trim()"
+              >
+                Enviar confirmação
+              </button>
+            </form>
+            @if (emailMessage()) {
+              <p role="status">{{ emailMessage() }}</p>
+            }
+          } @else {
+            <p>Os alertas por e-mail ainda não estão disponíveis.</p>
+          }
+        </article>
+      </section>
+    </div>
+  } @else if (!loading()) {
+    <a href="/alertas">Voltar às preferências</a>
+  }
+</main>
